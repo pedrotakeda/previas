@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Oásis | Custóias | Grelhados no Carvão e Pratos Tradicionais</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDFBF7',
+                        warm: '#F4EFE6',
+                        terracotta: '#C85A32',
+                        'terracotta-dark': '#A34522',
+                        coffee: '#2C221E',
+                        'coffee-light': '#4A3B35',
+                        sand: '#E6DED0',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-cream text-coffee font-sans antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-md border-b border-sand/60 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-terracotta text-white flex items-center justify-center font-serif font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+                    O
+                </div>
+                <div>
+                    <span class="font-serif text-2xl font-bold tracking-tight block text-coffee">Café Oásis</span>
+                    <span class="text-xs uppercase tracking-widest text-terracotta font-semibold block">Custóias</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm">
+                <a href="#sobre" class="hover:text-terracotta transition-colors">A Nossa Casa</a>
+                <a href="#ementa" class="hover:text-terracotta transition-colors">Ementa & Grelhados</a>
+                <a href="#pratos-dia" class="hover:text-terracotta transition-colors">Pratos do Dia</a>
+                <a href="#contacto" class="hover:text-terracotta transition-colors">Localização & Horário</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="https://wa.me/351925052430" target="_blank" rel="noopener noreferrer" class="bg-terracotta hover:bg-terracotta-dark text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm hover:shadow transition-all flex items-center gap-2">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Reservas / Encomendas
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden p-2 text-coffee focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-sand px-4 pt-2 pb-6 space-y-3">
+            <a href="#sobre" class="block py-2 font-medium hover:text-terracotta">A Nossa Casa</a>
+            <a href="#ementa" class="block py-2 font-medium hover:text-terracotta">Ementa & Grelhados</a>
+            <a href="#pratos-dia" class="block py-2 font-medium hover:text-terracotta">Pratos do Dia</a>
+            <a href="#contacto" class="block py-2 font-medium hover:text-terracotta">Localização & Horário</a>
+            <a href="https://wa.me/351925052430" target="_blank" rel="noopener noreferrer" class="w-full mt-2 bg-terracotta text-white text-center py-3 rounded-xl font-semibold flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                Contactar via WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-32 bg-gradient-to-b from-warm to-cream overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-sand/60 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-terracotta">
+                        <svg class="w-4 h-4 text-amber-500 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <span>4,5 / 5.0 (348 Avaliações) • Custóias</span>
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-coffee leading-[1.1]">
+                        Sabe bem. <br><span class="italic text-terracotta">Sabe a casa.</span>
+                    </h1>
+                    <p class="text-lg text-coffee-light max-w-xl font-normal leading-relaxed">
+                        Bem-vindo ao Café Oásis, o seu refúgio gastronómico em Custóias. Desfrute dos nossos grelhados no carvão, peticos tradicionais e pratos do dia preparados com genuíno carinho artesanal.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                        <a href="#ementa" class="bg-coffee hover:bg-coffee-light text-cream text-center px-8 py-4 rounded-xl font-semibold text-sm transition-all shadow-md">
+                            Ver Ementa & Preços
+                        </a>
+                        <a href="https://maps.app.goo.gl/o1" target="_blank" rel="noopener noreferrer" class="border border-sand hover:border-terracotta bg-white/50 text-coffee text-center px-8 py-4 rounded-xl font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                            <svg class="w-4 h-4 text-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Como Chegar
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-6 pt-4 text-xs font-medium text-coffee-light">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Refeição no local
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Para viagem (Take-away)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editorial Visual Showcase -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-sand to-terracotta/20 rounded-3xl transform rotate-2"></div>
+                        <div class="relative bg-white p-6 sm:p-8 rounded-2xl shadow-xl border border-sand/80 space-y-6">
+                            <div class="flex items-center justify-between border-b border-sand pb-4">
+                                <div>
+                                    <h3 class="font-serif font-bold text-xl text-coffee">Café Restaurante Oásis</h3>
+                                    <p class="text-xs text-coffee-light">Rua dos Fogueteiros 509, Custóias</p>
+                                </div>
+                                <span class="bg-amber-100 text-amber-800 text-xs px-2.5 py-1 rounded-full font-semibold">€10–15 / pessoa</span>
+                            </div>
+                            
+                            <div class="space-y-4 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 bg-warm rounded-lg text-terracotta mt-0.5">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-coffee">Horário de Funcionamento</p>
+                                        <p class="text-coffee-light text-xs">Almoço: 12h00 às 15h00 | Jantar: 19h00 às 21h30</p>
+                                        <p class="text-xs text-terracotta mt-0.5 font-medium">Abre às terças-feiras (05:00)</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2 bg-warm rounded-lg text-terracotta mt-0.5">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-coffee">Telefone / WhatsApp</p>
+                                        <p class="text-coffee-light text-xs">+351 925 052 430</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <a href="https://wa.me/351925052430" target="_blank" rel="noopener noreferrer" class="w-full bg-warm hover:bg-sand text-coffee font-semibold py-3 rounded-xl text-xs uppercase tracking-wider text-center block transition-colors border border-sand">
+                                Fazer Encomenda Rápida
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre / Conceito -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <span class="text-xs uppercase tracking-widest text-terracotta font-bold block">Tradição & Aconchego</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee">O verdadeiro sabor da boa mesa portuguesa</h2>
+                <div class="w-16 h-1 bg-terracotta mx-auto rounded-full"></div>
+                <p class="text-coffee-light text-base leading-relaxed pt-2">
+                    No Café Oásis, cada refeição é preparada com o rigor e a alma da gastronomia tradicional. Seja para saborear uma inconfundível bifana, um prego no pão ou render-se aos nossos grelhados no carvão e pratos do dia variados, garantimos sempre um ambiente familiar e acolhedor.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-cream p-8 rounded-2xl border border-sand/60 text-center space-y-4 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-terracotta/10 text-terracotta rounded-full flex items-center justify-center mx-auto">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path></svg>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-coffee">Grelhados no Carvão</h3>
+                    <p class="text-sm text-coffee-light leading-relaxed">
+                        Carnes selecionadas e grelhadas na brasa com ponto perfeito, acompanhadas por batata frita caseira e todo o sabor genuíno.
+                    </p>
+                </div>
+
+                <div class="bg-cream p-8 rounded-2xl border border-sand/60 text-center space-y-4 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-terracotta/10 text-terracotta rounded-full flex items-center justify-center mx-auto">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-coffee">Pratos do Dia Variados</h3>
+                    <p class="text-sm text-coffee-light leading-relaxed">
+                        De segunda a sábado, uma seleção rica de pratos tradicionais portugueses — desde a feijoada à transmontana aos rojões e cozido.
+                    </p>
+                </div>
+
+                <div class="bg-cream p-8 rounded-2xl border border-sand/60 text-center space-y-4 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-terracotta/10 text-terracotta rounded-full flex items-center justify-center mx-auto">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-coffee">Take-Away & Sandes</h3>
+                    <p class="text-sm text-coffee-light leading-relaxed">
+                        Torradas, sandes variadas de presunto, paio ou queijo e serviço de take-away rápido para desfrutar onde quiser.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pratos do Dia / Destaques Instagram -->
+    <section id="pratos-dia" class="py-20 bg-warm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div class="space-y-3">
+                    <span class="text-xs uppercase tracking-widest text-terracotta font-bold block">Sugestões e Especiais</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee">Os Nossos Pratos do Dia</h2>
+                </div>
+                <p class="text-coffee-light text-sm max-w-sm mt-4 md:mt-0">
+                    Acompanhe a nossa rota diária de sabores caseiros. Cada dia traz uma surpresa tradicional imperdível.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-5 border border-sand/80 shadow-sm space-y-3">
+                    <div class="bg-warm rounded-xl p-4 text-center">
+                        <span class="text-xs font-bold text-terracotta uppercase tracking-wider block mb-1">Quinta-feira</span>
+                        <h4 class="font-serif font-bold text-lg text-coffee">Feijoada à Transmontana</h4>
+                    </div>
+                    <p class="text-xs text-coffee-light text-center">Rico em sabores autênticos, preparado lentamente com carnes selecionadas.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-5 border border-sand/80 shadow-sm space-y-3">
+                    <div class="bg-warm rounded-xl p-4 text-center">
+                        <span class="text-xs font-bold text-terracotta uppercase tracking-wider block mb-1">Segunda-feira</span>
+                        <h4 class="font-serif font-bold text-lg text-coffee">Massa à Lavrador</h4>
+                    </div>
+                    <p class="text-xs text-coffee-light text-center">Um clássico reconfortante da culinária tradicional portuguesa.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-5 border border-sand/80 shadow-sm space-y-3">
+                    <div class="bg-warm rounded-xl p-4 text-center">
+                        <span class="text-xs font-bold text-terracotta uppercase tracking-wider block mb-1">Sexta-feira</span>
+                        <h4 class="font-serif font-bold text-lg text-coffee">Rojões / Cozido à Portuguesa</h4>
+                    </div>
+                    <p class="text-xs text-coffee-light text-center">A verdadeira festa dos sabores portugueses para fechar a semana.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl p-5 border border-sand/80 shadow-sm space-y-3">
+                    <div class="bg-warm rounded-xl p-4 text-center">
+                        <span class="text-xs font-bold text-terracotta uppercase tracking-wider block mb-1">Quarta-feira</span>
+                        <h4 class="font-serif font-bold text-lg text-coffee">Frango à Púcara / Guia</h4>
+                    </div>
+                    <p class="text-xs text-coffee-light text-center">Aromas apurados e carne tenra com preparação artesanal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ementa Completa -->
+    <section id="ementa" class="py-20 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-3 mb-16">
+                <span class="text-xs uppercase tracking-widest text-terracotta font-bold block">Cardápio Oficial</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee">Ementa & Preços</h2>
+                <div class="w-16 h-1 bg-terracotta mx-auto rounded-full"></div>
+                <p class="text-coffee-light text-sm">Escolha entre as nossas famosas bifanas, pregos e grelhados no carvão servidos com excelência.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Coluna 1: Grelhados, Bifanas e Sandes -->
+                <div class="bg-white p-8 rounded-3xl border border-sand shadow-sm space-y-8">
+                    <div>
+                        <h3 class="font-serif text-2xl font-bold text-coffee border-b border-sand pb-3 mb-6 flex items-center justify-between">
+                            <span>Grelhados no Carvão & Bifanas</span>
+                            <span class="text-xs font-sans text-terracotta font-semibold uppercase">Especialidade</span>
+                        </h3>
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bifana</span>
+                                <span class="font-semibold text-terracotta">2,20€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bifana c/ Queijo</span>
+                                <span class="font-semibold text-terracotta">2,50€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bifana c/ Queijo e Fiambre</span>
+                                <span class="font-semibold text-terracotta">2,70€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bifana c/ Ovo</span>
+                                <span class="font-semibold text-terracotta">2,60€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bifana de Porco Preto</span>
+                                <span class="font-semibold text-terracotta">3,40€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Entremeada de Porco</span>
+                                <span class="font-semibold text-terracotta">3,00€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Prego no Pão</span>
+                                <span class="font-semibold text-terracotta">3,20€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Prego c/ Queijo e Fiambre</span>
+                                <span class="font-semibold text-terracotta">3,70€</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="font-serif text-xl font-bold text-coffee border-b border-sand pb-2 mb-4">Sandes & Torradas</h4>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Tosta Mista</span>
+                                <span class="font-semibold text-terracotta">2,60€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Torrada / Meia Torrada</span>
+                                <span class="font-semibold text-terracotta">1,50€ / 1,00€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Sandes de Presunto</span>
+                                <span class="font-semibold text-terracotta">2,20€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Sandes de Queijo ou Fiambre</span>
+                                <span class="font-semibold text-terracotta">1,60€</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Coluna 2: Menú de Pratos Principais e Sugestões do Chefe -->
+                <div class="bg-white p-8 rounded-3xl border border-sand shadow-sm space-y-8">
+                    <div>
+                        <h3 class="font-serif text-2xl font-bold text-coffee border-b border-sand pb-3 mb-6 flex items-center justify-between">
+                            <span>Pratos Principais (Menú)</span>
+                            <span class="text-xs font-sans text-coffee-light font-normal">Bebida 0,33l, Café e Sobremesa incluídos</span>
+                        </h3>
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bitoque de Porco</span>
+                                <span class="font-semibold text-terracotta">9,00€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bitoque de Vaca</span>
+                                <span class="font-semibold text-terracotta">11,00€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Bifinhos c/ Cogumelos</span>
+                                <span class="font-semibold text-terracotta">12,50€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Febras de Porco</span>
+                                <span class="font-semibold text-terracotta">11,00€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Grelhada Mista</span>
+                                <span class="font-semibold text-terracotta">12,50€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Costoleta do Cachaço</span>
+                                <span class="font-semibold text-terracotta">12,00€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Lagartos de Porco Preto</span>
+                                <span class="font-semibold text-terracotta">14,50€</span>
+                            </li>
+                            <li class="flex justify-between items-baseline border-b border-dashed border-sand/60 pb-2">
+                                <span class="font-medium text-coffee">Picanha</span>
+                                <span class="font-semibold text-terracotta">18,50€</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="font-serif text-xl font-bold text-coffee border-b border-sand pb-2 mb-4">Sugestão do Chefe & Acompanhamentos</h4>
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div class="bg-warm p-4 rounded-xl border border-sand">
+                                <p class="text-xs font-semibold text-coffee">Dose Batata Frita</p>
+                                <p class="text-terracotta font-bold mt-1">3,50€</p>
+                            </div>
+                            <div class="bg-warm p-4 rounded-xl border border-sand">
+                                <p class="text-xs font-semibold text-coffee">Frango à Guia (1h)</p>
+                                <p class="text-terracotta font-bold mt-1">12,50€</p>
+                            </div>
+                            <div class="bg-warm p-4 rounded-xl border border-sand">
+                                <p class="text-xs font-semibold text-coffee">Sopa do Dia</p>
+                                <p class="text-terracotta font-bold mt-1">1,60€</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto & Localização -->
+    <section id="contacto" class="py-20 bg-warm border-t border-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs uppercase tracking-widest text-terracotta font-bold block">Visite-nos</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee">Esperamos por si em Custóias</h2>
+                    <p class="text-coffee-light text-base leading-relaxed">
+                        Venha desfrutar de um ambiente acolhedor e de pratos inesquecíveis. Estamos localizados na Rua dos Fogueteiros, com fácil acesso e estacionamento nas imediações.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl border border-sand/80 shadow-sm">
+                            <div class="p-3 bg-warm text-terracotta rounded-xl">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-coffee text-sm">Morada</h4>
+                                <p class="text-coffee-light text-xs">Rua dos Fogueteiros 509, Custóias, Portugal</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl border border-sand/80 shadow-sm">
+                            <div class="p-3 bg-warm text-terracotta rounded-xl">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-coffee text-sm">Telefone / Encomendas</h4>
+                                <p class="text-coffee-light text-xs">+351 925 052 430</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl border border-sand/80 shadow-sm">
+                            <div class="p-3 bg-warm text-terracotta rounded-xl">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-coffee text-sm">Horário de Refeições</h4>
+                                <p class="text-coffee-light text-xs">Almoço: 12h00 às 15h00 | Jantar: 19h00 às 21h30</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="https://wa.me/351925052430" target="_blank" rel="noopener noreferrer" class="bg-terracotta hover:bg-terracotta-dark text-white font-semibold px-8 py-4 rounded-xl text-sm transition-all shadow-md inline-flex items-center gap-2">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                            Falar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl border border-sand shadow-sm space-y-4">
+                    <div class="w-full h-80 rounded-2xl overflow-hidden bg-sand flex items-center justify-center relative">
+                        <!-- Mapa Estilizado / Placeholder interativo -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-coffee/20 to-terracotta/10 flex flex-col items-center justify-center p-6 text-center">
+                            <svg class="w-12 h-12 text-terracotta mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <h4 class="font-serif font-bold text-lg text-coffee">Café Oásis • Custóias</h4>
+                            <p class="text-xs text-coffee-light mt-1">Rua dos Fogueteiros 509</p>
+                            <a href="https://maps.app.goo.gl/o1" target="_blank" rel="noopener noreferrer" class="mt-4 bg-coffee text-white px-5 py-2.5 rounded-xl text-xs font-semibold hover:bg-coffee-light transition-colors">
+                                Abrir Rota no Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-coffee text-cream py-12 border-t border-coffee-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-terracotta text-white flex items-center justify-center font-serif font-bold text-base">
+                    O
+                </div>
+                <div>
+                    <span class="font-serif text-lg font-bold tracking-tight block">Café Oásis</span>
+                    <span class="text-xs text-sand/60">Custóias, Portugal</span>
+                </div>
+            </div>
+
+            <p class="text-xs text-sand/60 text-center">
+                &copy; <span id="year"></span> Café Oásis. Todos os direitos reservados. Desenvolvido com excelência por peks studio.
+            </p>
+
+            <div class="flex items-center gap-4 text-xs font-medium">
+                <a href="#sobre" class="hover:text-terracotta transition-colors">Sobre</a>
+                <a href="#ementa" class="hover:text-terracotta transition-colors">Ementa</a>
+                <a href="#contacto" class="hover:text-terracotta transition-colors">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para menu mobile e ano -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
