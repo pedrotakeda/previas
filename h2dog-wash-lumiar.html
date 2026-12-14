@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H2DOG Wash Lumiar | Banho Self-Service e Tosquia em Lisboa</title>
+    <meta name="description" content="Espaço de banho self-service e banhos premium com tosquia para cães e gatos no Lumiar, Lisboa. Aberto todos os dias das 09:00 às 22:00.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f7f9',
+                            100: '#dceef3',
+                            200: '#b8dee7',
+                            300: '#85c5d4',
+                            400: '#54a6bc',
+                            500: '#38889e',
+                            600: '#2e6e81',
+                            700: '#285a69',
+                            800: '#244955',
+                            900: '#213e48',
+                        },
+                        accent: {
+                            50: '#fdf2f6',
+                            100: '#fbe8ef',
+                            500: '#d94680',
+                            600: '#c22d69',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-[#fcfdfd] text-slate-700 font-sans antialiased pb-24 md:pb-0">
+
+    <!-- Top Bar / Aviso -->
+    <div class="bg-slate-900 text-slate-200 text-xs sm:text-sm py-2.5 px-4 text-center font-medium">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-6">
+            <span><i class="fa-solid fa-location-dot mr-1.5 text-brand-300"></i> R. Mário Eloy 6 Lj E, 1750-311 Lisboa</span>
+            <span class="hidden sm:inline text-slate-600">•</span>
+            <span><i class="fa-solid fa-clock mr-1.5 text-brand-300"></i> Aberto todos os dias: 09:00 – 22:00</span>
+            <span class="hidden sm:inline text-slate-600">•</span>
+            <span><i class="fa-solid fa-phone mr-1.5 text-brand-300"></i> +351 912 768 494</span>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md shadow-xs border-b border-slate-100 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-2xl bg-brand-600 flex items-center justify-center text-white shadow-sm group-hover:bg-brand-700 transition">
+                    <i class="fa-solid fa-dog text-xl"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight text-slate-900 block leading-tight">H2DOG Wash</span>
+                    <span class="text-xs font-semibold tracking-wider text-brand-500 uppercase">Lumiar • Lisboa</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600 text-sm">
+                <a href="#self-service" class="hover:text-brand-600 transition">Self-Service</a>
+                <a href="#servicos" class="hover:text-brand-600 transition">Banho & Tosquia</a>
+                <a href="#precos" class="hover:text-brand-600 transition">Preçário</a>
+                <a href="#avaliacoes" class="hover:text-brand-600 transition">Avaliações (4.9★)</a>
+                <a href="#contacto" class="hover:text-brand-600 transition">Localização</a>
+            </nav>
+
+            <!-- CTA Desktop -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://www.google.com/maps/search/?api=1&query=H2DOG+Wash+Lumiar+Lisboa" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-semibold text-sm hover:bg-slate-50 transition flex items-center gap-2">
+                    <i class="fa-solid fa-map-location-dot text-brand-600"></i> Rotas
+                </a>
+                <a href="https://wa.me/351912768494?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20ou%20agendar%20um%20serviço%20no%20H2DOG%20Wash%20Lumiar." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md shadow-emerald-600/10 transition flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-b from-brand-50/60 via-white to-[#fcfdfd] text-slate-900 py-16 lg:py-24 overflow-hidden border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Google Rating Badge -->
+                    <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-slate-200 text-sm shadow-sm">
+                        <div class="flex text-amber-500 gap-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="font-bold text-slate-900">4,9</span>
+                        <span class="text-slate-500">(193 avaliações no Google)</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.1]">
+                        Banho Self-Service <span class="text-brand-600">&</span> Tosquia em Lisboa
+                    </h1>
+
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Espaço acolhedor e totalmente equipado no Lumiar para cuidar do seu animal de estimação. Banhos self-service económicos desde 1€ ou serviços profissionais por marcação.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="https://wa.me/351912768494?text=Olá!%20Gostaria%20de%20marcar%20um%20serviço%20no%20H2DOG%20Wash%20Lumiar." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-lg shadow-emerald-600/20 transition flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Agendar por WhatsApp
+                        </a>
+                        <a href="#precos" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 font-bold text-base border border-slate-200 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-tag text-brand-600"></i> Ver Preçário Completo
+                        </a>
+                    </div>
+
+                    <!-- Highlights pills -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/60 max-w-lg mx-auto lg:mx-0">
+                        <div class="text-center lg:text-left">
+                            <span class="block text-2xl font-black text-brand-600">Desde 1€</span>
+                            <span class="text-xs text-slate-500 font-medium">Self-Service</span>
+                        </div>
+                        <div class="text-center lg:text-left border-x border-slate-200/60 px-2">
+                            <span class="block text-2xl font-black text-slate-900">09h – 22h</span>
+                            <span class="text-xs text-slate-500 font-medium">Aberto Todos os Dias</span>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <span class="block text-2xl font-black text-accent-500">Cães & Gatos</span>
+                            <span class="text-xs text-slate-500 font-medium">Banhos & Tosquias</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Card / Estúdio -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white p-4 sm:p-6 rounded-3xl shadow-xl border border-slate-100 relative space-y-4">
+                        <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100 flex items-center justify-center">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-transparent z-10"></div>
+                            <!-- Mock foto ambiente loja -->
+                            <div class="absolute inset-0 bg-brand-700 flex flex-col items-center justify-center text-white p-6 text-center">
+                                <i class="fa-solid fa-store text-5xl mb-3 text-brand-200"></i>
+                                <h3 class="text-xl font-bold">H2DOG Wash Lumiar</h3>
+                                <p class="text-xs text-brand-100 mt-1">R. Mário Eloy 6 Lj E, Lisboa</p>
+                            </div>
+                            <div class="absolute bottom-4 left-4 right-4 z-20 text-white flex justify-between items-end">
+                                <div>
+                                    <span class="bg-emerald-500/90 text-white text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Aberto Agora</span>
+                                    <p class="text-xs text-slate-200 mt-1">Fecha às 22:00</p>
+                                </div>
+                                <span class="text-xs font-medium text-slate-300"><i class="fa-solid fa-shield-heart text-accent-500 mr-1"></i> Espaço Pet Friendly</span>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                            <a href="https://www.google.com/maps/search/?api=1&query=H2DOG+Wash+Lumiar+Lisboa" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-800 text-center font-semibold text-xs transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-route text-brand-600"></i> Como Chegar
+                            </a>
+                            <a href="tel:+351912768494" class="p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 text-center font-semibold text-xs transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-phone text-brand-600"></i> Ligar Agora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Self-Service Section -->
+    <section id="self-service" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1.5 rounded-full">Independência e Praticidade</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Banho Self-Service</h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Tudo o que precisa para dar banho ao seu doguinho num ambiente simples, rápido e cómodo.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 text-center space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center mx-auto text-lg font-bold shadow-sm">
+                        <i class="fa-solid fa-shower"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg">Champô</h3>
+                    <p class="text-slate-600 text-sm">Formulado para cuidar da pele e pelo do seu animal.</p>
+                </div>
+
+                <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 text-center space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center mx-auto text-lg font-bold shadow-sm">
+                        <i class="fa-solid fa-bug-slash"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg">Champô Anti-Pulgas</h3>
+                    <p class="text-slate-600 text-sm">Proteção e limpeza profunda durante o banho.</p>
+                </div>
+
+                <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 text-center space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center mx-auto text-lg font-bold shadow-sm">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg">Condicionador</h3>
+                    <p class="text-slate-600 text-sm">Pelo macio, brilhante e fácil de escovar.</p>
+                </div>
+
+                <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 text-center space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center mx-auto text-lg font-bold shadow-sm">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg">Secador</h3>
+                    <p class="text-slate-600 text-sm">Equipamento profissional para secagem rápida.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-gradient-to-r from-brand-600 to-brand-800 rounded-3xl p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+                <div class="space-y-2 text-center md:text-left">
+                    <span class="bg-white/20 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">Banhos desde</span>
+                    <h3 class="text-3xl font-extrabold">1€ por sessão</h3>
+                    <p class="text-brand-100 text-sm max-w-xl">Sem marcação prévia necessária. Traga o seu patudo e desfrute de um espaço totalmente preparado.</p>
+                </div>
+                <a href="https://wa.me/351912768494?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20espaço%20self-service." target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-white text-brand-800 hover:bg-brand-50 font-bold text-sm shadow-md transition flex items-center gap-2 whitespace-nowrap">
+                    <i class="fa-brands fa-whatsapp text-emerald-600 text-lg"></i> Saber Mais
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Premium & Tosquia -->
+    <section id="servicos" class="py-20 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <span class="text-accent-600 font-bold text-xs uppercase tracking-widest bg-accent-50 px-3 py-1.5 rounded-full">Serviço Profissional</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Banhos Premium e Tosquias</h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Cuidados especializados para cães e gatos, realizados por profissionais por marcação prévia.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4">
+                    <div class="w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 flex items-center justify-center text-2xl font-bold">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Tosquia a Máquina / Tesoura</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Corte adaptado à raça ou ao gosto do dono, combinando máquina e tesoura para um acabamento perfeito.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-2xl font-bold">
+                        <i class="fa-solid fa-paw"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Banhos Pelo Curto / Médio</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Tratamento adequado para pelagens densas ou curtas, garantindo limpeza profunda e saúde da pele.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl font-bold">
+                        <i class="fa-solid fa-cat"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Serviços para Gatos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Banho, escovagem para pelo curto e comprido, realizados com total segurança e com a presença do dono.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preçário Completo (Baseado Exatamente nos Prints) -->
+    <section id="precos" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1.5 rounded-full">Transparência Total</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Preçário de Serviços</h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Consulte os valores exatos para banhos premium, tosquias e cuidados especializados.
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Cão Pequeno -->
+                <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/60">
+                    <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2 pb-3 border-b border-slate-200">
+                        <i class="fa-solid fa-dog text-brand-600"></i> Cão Pequeno (1kg a 9kg) - Banho Premium & Tosquias
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center py-3 border-b border-slate-200/60 gap-2">
+                            <div>
+                                <span class="font-bold text-slate-900 block">Banho Pelo Curto</span>
+                                <span class="text-xs text-slate-500">Cães de pelo curto têm uma pelagem densa, curta e rente ao corpo. Ex: Pitbull...</span>
+                            </div>
+                            <span class="text-lg font-black text-brand-600">19 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <span class="font-bold text-slate-900">Banho Pelo Médio</span>
+                            <span class="text-lg font-black text-brand-600">26 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <div>
+                                <span class="font-bold text-slate-900 block">Tosquia a Máquina</span>
+                                <span class="text-xs text-slate-500">Tosquia combinada máquina e tesoura (corpo a máquina)</span>
+                            </div>
+                            <span class="text-lg font-black text-brand-600">29 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <div>
+                                <span class="font-bold text-slate-900 block">Corte a Tesoura</span>
+                                <span class="text-xs text-slate-500">Corte só a tesoura (aparos) ou corte a raça</span>
+                            </div>
+                            <span class="text-lg font-black text-brand-600">35 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cão Médio -->
+                <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/60">
+                    <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2 pb-3 border-b border-slate-200">
+                        <i class="fa-solid fa-dog text-brand-600"></i> Cão Médio (10kg a 25kg)
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center py-3 border-b border-slate-200/60 gap-2">
+                            <div>
+                                <span class="font-bold text-slate-900 block">Banho Pelo Curto</span>
+                                <span class="text-xs text-slate-500">Cães de pelo curto têm uma pelagem densa, curta e rente ao corpo. Ex: Pitbull, B...</span>
+                            </div>
+                            <span class="text-lg font-black text-brand-600">23 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <span class="font-bold text-slate-900">Banho Pelo Médio</span>
+                            <span class="text-lg font-black text-brand-600">30 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <span class="font-bold text-slate-900">Corte a Tesoura</span>
+                            <span class="text-lg font-black text-brand-600">40 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cão Grande & Gigante -->
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/60">
+                        <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2 pb-3 border-b border-slate-200">
+                            <i class="fa-solid fa-dog text-brand-600"></i> Cão Grande (26kg a 35kg)
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-slate-200/60">
+                                <span class="font-bold text-slate-900 text-sm">Banho Pelo Curto</span>
+                                <span class="text-base font-black text-brand-600">29 €</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-slate-200/60">
+                                <span class="font-bold text-slate-900 text-sm">Banho Pelo Médio</span>
+                                <span class="text-base font-black text-brand-600">35 €</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <span class="font-bold text-slate-900 text-sm">Corte a Tesoura</span>
+                                <span class="text-base font-black text-brand-600">45 €</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/60">
+                        <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2 pb-3 border-b border-slate-200">
+                            <i class="fa-solid fa-dog text-brand-600"></i> Cão Gigante (+35kg)
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-slate-200/60">
+                                <span class="font-bold text-slate-900 text-sm">Banho Pelo Curto</span>
+                                <span class="text-base font-black text-brand-600">39 €</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gatos, Coelhos e Outros -->
+                <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/60">
+                    <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2 pb-3 border-b border-slate-200">
+                        <i class="fa-solid fa-cat text-brand-600"></i> Gatos, Coelhos & Serviços Específicos (Apenas com a presença do dono)
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <span class="font-bold text-slate-900">[Coelho] Corte de Unha</span>
+                            <span class="text-lg font-black text-brand-600">5 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <div>
+                                <span class="font-bold text-slate-900 block">[Gato] Banho Pelo Curto</span>
+                                <span class="text-xs text-slate-500">Pelo curto têm uma pelagem densa, curta e rente a...</span>
+                            </div>
+                            <span class="text-lg font-black text-brand-600">30 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <span class="font-bold text-slate-900">[Gato] Escovagem Pelo Curto</span>
+                            <span class="text-lg font-black text-brand-600">15 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <span class="font-bold text-slate-900">[Gato] Escovagem Pelo Longo</span>
+                            <span class="text-lg font-black text-brand-600">15 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-slate-200/60">
+                            <span class="font-bold text-slate-900">[Apenas] Tosquia Higiénica</span>
+                            <span class="text-lg font-black text-brand-600">10 €</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <span class="font-bold text-slate-900">[Apenas] Corte Unhas</span>
+                            <span class="text-lg font-black text-brand-600">5 €</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Botão de Marcação -->
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/351912768494?text=Olá!%20Gostaria%20de%20marcar%20um%20serviço%20com%20base%20no%20preçário." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-xl shadow-emerald-600/20 transition">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i> Marcar Serviço por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações Reais do Google -->
+    <section id="avaliacoes" class="py-20 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <span class="text-amber-500 font-bold text-xs uppercase tracking-widest bg-amber-50 px-3 py-1.5 rounded-full flex items-center justify-center w-fit mx-auto gap-1">
+                    <i class="fa-solid fa-star"></i> 4,9 em 193 Avaliações no Google
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">O que dizem os nossos clientes</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Avaliação 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-base">"Espaço muito acolhedor tanto para os donos como para os animais."</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-accent-500 text-white font-bold flex items-center justify-center text-sm">L</div>
+                        <div>
+                            <span class="font-bold text-slate-900 text-sm block">Cliente Google</span>
+                            <span class="text-xs text-slate-400">Avaliação verificada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avaliação 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-base">"O lugar tem tudo o que você precisa para dar banho no seu doguinho."</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center text-sm">C</div>
+                        <div>
+                            <span class="font-bold text-slate-900 text-sm block">Cliente Google</span>
+                            <span class="text-xs text-slate-400">Avaliação verificada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avaliação 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-base">"A parte de self-service podia ter o secador separado da zona dos banhos."</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-slate-800 text-white font-bold flex items-center justify-center text-sm">M</div>
+                        <div>
+                            <span class="font-bold text-slate-900 text-sm block">Cliente Google</span>
+                            <span class="text-xs text-slate-400">Avaliação verificada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto & Localização -->
+    <section id="contacto" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1.5 rounded-full">Visite-nos</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Onde Estamos</h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Encontramo-nos numa zona de fácil acesso no Lumiar, com abertura alargada todos os dias da semana para sua total comodidade.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Morada</h3>
+                                <p class="text-slate-600 text-sm">R. Mário Eloy 6 Lj E, 1750-311 Lisboa, Portugal</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Horário de Funcionamento</h3>
+                                <p class="text-slate-600 text-sm">Aberto todos os dias: 09:00 – 22:00</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Telefone / WhatsApp</h3>
+                                <p class="text-slate-600 text-sm">+351 912 768 494</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="https://wa.me/351912768494?text=Olá!%20Gostaria%20de%20falar%20com%20o%20H2DOG%20Wash%20Lumiar." target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Enviar Mensagem
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=H2DOG+Wash+Lumiar+Lisboa" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 font-bold text-sm border border-slate-200 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-map-location-dot text-brand-600"></i> Abrir no Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 h-[400px] bg-slate-100 relative flex items-center justify-center">
+                        <div class="absolute inset-0 bg-brand-900/10 flex flex-col items-center justify-center p-6 text-center">
+                            <i class="fa-solid fa-map text-5xl text-brand-600 mb-3"></i>
+                            <h3 class="text-xl font-bold text-slate-900">H2DOG Wash Lumiar</h3>
+                            <p class="text-slate-600 text-sm mt-1">R. Mário Eloy 6 Lj E, Lisboa</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=H2DOG+Wash+Lumiar+Lisboa" target="_blank" rel="noopener noreferrer" class="mt-4 px-5 py-2.5 rounded-xl bg-brand-600 text-white font-bold text-xs shadow hover:bg-brand-700 transition">
+                                Ver Rota Direta no Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Discreto -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-sm">
+            <div>
+                <span class="text-white font-bold block text-base">H2DOG Wash Lumiar</span>
+                <p class="text-xs text-slate-500 mt-0.5">Banho Self-Service e Tosquia em Lisboa</p>
+            </div>
+            <p class="text-xs text-slate-500">© 2026 H2DOG Wash Lumiar. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Barra Fixa Mobile (md:hidden) -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 shadow-lg flex items-center gap-3">
+        <a href="https://wa.me/351912768494?text=Olá!%20Gostaria%20de%20obter%20mais%20informações." target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-sm">
+            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=H2DOG+Wash+Lumiar+Lisboa" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-brand-600 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-sm">
+            <i class="fa-solid fa-map-location-dot text-xs"></i> Como Chegar
+        </a>
+    </div>
+
+</body>
+</html>
