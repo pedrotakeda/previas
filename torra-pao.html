@@ -4,175 +4,114 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Torra & Pão — Cafetaria Artesanal em Lisboa</title>
-    
-    <!-- Tailwind CSS -->
+    <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        terracotta: {
-                            50: '#fdf8f6',
-                            100: '#fbe8e3',
-                            600: '#c85a32',
-                            700: '#a84724',
-                            800: '#8a3a1f',
-                        },
-                        cream: {
-                            50: '#fcfbfa',
-                            100: '#f7f4f0',
-                            200: '#ede7de',
-                            300: '#dfd5c7',
-                        },
-                        cafe: {
-                            800: '#4a3b32',
-                            900: '#2c221c',
-                        }
+                        creme: '#FDFBF7',
+                        terracota: '#C85A32',
+                        'terracota-dark': '#A84520',
+                        cafe: '#2C221E',
+                        'cafe-light': '#4A3B34',
+                        areia: '#F4EFE6'
                     },
                     fontFamily: {
                         serif: ['"Playfair Display"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: #f7f4f0;
-            color: #2c221c;
-        }
-        h1, h2, h3, h4, .font-serif {
-            font-family: 'Playfair Display', Georgia, serif;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="antialiased pb-20 md:pb-0">
+<body class="bg-creme text-cafe font-sans antialiased pb-20 md:pb-0 selection:bg-terracota selection:text-white">
 
-    <!-- Top bar com Aviso de Horário -->
-    <div class="bg-cafe-900 text-cream-200 text-xs py-2 px-4 text-center font-medium tracking-wide">
-        <span>📍 R. de São Bento 142, Lisboa</span>
-        <span class="mx-2">•</span>
-        <span class="text-terracotta-100 font-semibold">Cafetaria & Padaria Artesanal</span>
-    </div>
-
-    <!-- Cabeçalho Principal -->
-    <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-cream-200 transition-all">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-full bg-terracotta-600 text-white flex items-center justify-center font-serif font-bold text-xl shadow-sm">
-                    T
-                </div>
-                <div>
-                    <h1 class="font-serif text-xl sm:text-2xl font-bold text-cafe-900 leading-tight">Torra & Pão</h1>
-                    <p class="text-xs text-terracotta-700 font-medium">Cafetaria Artesanal</p>
-                </div>
-            </div>
-
-            <!-- Navegação Desktop -->
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-cafe-800">
-                <a href="#ementa" class="hover:text-terracotta-600 transition-colors">Ementa</a>
-                <a href="#sobre" class="hover:text-terracotta-600 transition-colors">O Espaço</a>
-                <a href="#avaliacoes" class="hover:text-terracotta-600 transition-colors">Avaliações</a>
-                <a href="#contacto" class="hover:text-terracotta-600 transition-colors">Localização & Horário</a>
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-creme/90 backdrop-blur-md border-b border-areia">
+        <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl md:text-3xl font-bold tracking-tight text-cafe">
+                Torra <span class="text-terracota">&</span> Pão
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-cafe-light">
+                <a href="#ementa" class="hover:text-terracota transition-colors">Ementa Artesanal</a>
+                <a href="#sobre" class="hover:text-terracota transition-colors">A Nossa Casa</a>
+                <a href="#horario" class="hover:text-terracota transition-colors">Horário</a>
+                <a href="#avaliacoes" class="hover:text-terracota transition-colors">Avaliações</a>
+                <a href="#contacto" class="hover:text-terracota transition-colors">Localização</a>
             </nav>
 
-            <!-- Ações Desktop -->
-            <div class="hidden md:flex items-center space-x-3">
-                <a href="https://www.google.com/maps/search/?api=1&query=Torra+&+Pão+Lisboa" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-sm font-semibold text-cafe-900 border border-cafe-300 rounded-full hover:bg-cream-100 transition-all flex items-center gap-2">
-                    <svg class="w-4 h-4 text-terracotta-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                    Como Chegar
-                </a>
-                <a href="https://wa.me/351213456789?text=Olá!%20Gostaria%20de%20fazer%20uma%20encomenda%20ou%20saber%20mais%20informações." target="_blank" rel="noopener noreferrer" class="px-5 py-2 text-sm font-semibold text-white bg-terracotta-600 rounded-full hover:bg-terracotta-700 shadow-md transition-all flex items-center gap-2">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/351213456789?text=Olá,%20gostaria%20de%20fazer%20uma%20encomenda%20na%20Torra%20&%20Pão." target="_blank" rel="noopener noreferrer" 
+                   class="bg-terracota hover:bg-terracota-dark text-white text-sm font-medium px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all flex items-center gap-2">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.767 5.766 0 1.015.27 1.968.742 2.788l-.789 2.877 2.955-.776c.78.434 1.688.685 2.659.685 3.181 0 5.767-2.587 5.767-5.766 0-3.18-2.586-5.765-5.767-5.765zm3.393 8.163c-.145.408-.838.747-1.157.794-.319.047-.723.076-1.164-.061-.397-.123-.912-.321-1.571-.603-1.077-.463-1.782-1.562-1.836-1.635-.054-.073-.435-.58-.435-1.107 0-.527.275-.785.372-.892.097-.107.212-.133.283-.133.071 0 .142.001.203.007.195.016.455-.075.711.558.256.633.871 2.133.947 2.287.076.154.127.334.025.538-.102.203-.153.33-.306.51-.153.18-.321.401-.459.538-.153.153-.313.32-.134.624.179.304.795 1.312 1.706 2.127 1.17 1.04 2.155 1.362 2.463 1.516.308.154.487.129.666-.077.179-.205.768-.895.973-1.201.205-.306.41-.255.688-.153.278.102 1.763.83 2.065.982.302.153.504.23.578.357.074.127.074.74-.131 1.347z"/></svg>
                     Encomendar
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- Secção Hero -->
-    <section class="relative bg-cream-100 py-16 lg:py-24 border-b border-cream-200 overflow-hidden">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-7 space-y-6">
-                    <!-- Google Rating Badge -->
-                    <div class="inline-flex items-center gap-2 bg-white/80 border border-cream-300 px-3 py-1.5 rounded-full text-xs font-semibold text-cafe-800 shadow-xs">
-                        <div class="flex text-amber-500">
-                            ★★★★★
+    <!-- Hero Section -->
+    <section class="relative bg-areia/50 py-16 md:py-24 border-b border-areia">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <div class="inline-flex items-center gap-2 bg-white px-3 py-1.5 rounded-full border border-areia text-xs font-semibold text-cafe-light">
+                    <span class="text-amber-500 font-bold">★ 4,8</span>
+                    <span>(247 avaliações no Google)</span>
+                </div>
+                <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-cafe leading-[1.1]">
+                    Cafetaria Artesanal & Padaria em Lisboa
+                </h1>
+                <p class="text-cafe-light text-base md:text-lg leading-relaxed font-normal">
+                    Desfrute do melhor pão de fermentação natural da cidade, croissants acabados de cozer e café de especialidade num espaço acolhedor e genuíno.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#ementa" class="bg-cafe hover:bg-cafe-light text-creme font-medium px-6 py-3.5 rounded-xl text-center transition-colors">
+                        Ver Ementa em Destaque
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=R.+de+São+Bento+142+Lisboa" target="_blank" rel="noopener noreferrer" 
+                       class="border border-cafe/20 hover:border-cafe text-cafe font-medium px-6 py-3.5 rounded-xl text-center transition-all flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Como Chegar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image Mosaic Grid (Representing the shop) -->
+            <div class="grid grid-cols-2 gap-3">
+                <div class="space-y-3">
+                    <div class="bg-cafe/10 rounded-2xl h-44 overflow-hidden flex items-center justify-center border border-areia relative group">
+                        <div class="absolute inset-0 bg-[radial-gradient(#C85A32_1px,transparent_1px)] [background-size:16px_16px] opacity-20"></div>
+                        <div class="text-center p-4 z-10">
+                            <span class="block font-serif text-2xl font-bold text-terracota">Artesanal</span>
+                            <span class="text-xs text-cafe-light uppercase tracking-wider font-semibold">Fermentação Natural</span>
                         </div>
-                        <span>4,8 (247 comentários no Google)</span>
                     </div>
-
-                    <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-cafe-900 leading-tight">
-                        Pão de Fermentação Natural & Café de Especialidade em Lisboa
-                    </h2>
-                    
-                    <p class="text-base sm:text-lg text-cafe-800 leading-relaxed font-normal max-w-2xl">
-                        Desfrute do aroma do pão acabado de cozer e de torradas artesanais preparadas com manteiga e flor de sal. Um espaço acolhedor na Rua de São Bento para o seu pequeno-almoço ou brunch.
-                    </p>
-
-                    <div class="flex flex-wrap gap-4 pt-2">
-                        <a href="https://wa.me/351213456789?text=Olá!%20Gostaria%20de%20encomendar%20uma%20refeição%20ou%20pão." target="_blank" rel="noopener noreferrer" class="px-7 py-3.5 bg-terracotta-600 text-white font-semibold rounded-full hover:bg-terracotta-700 shadow-md transition-all flex items-center gap-2 text-base">
-                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-                            Fazer Encomenda via WhatsApp
-                        </a>
-                        <a href="https://www.google.com/maps/search/?api=1&query=Torra+&+Pão+Rua+de+São+Bento+142+Lisboa" target="_blank" rel="noopener noreferrer" class="px-7 py-3.5 bg-white border border-cafe-300 text-cafe-900 font-semibold rounded-full hover:bg-cream-50 transition-all flex items-center gap-2 text-base shadow-xs">
-                            <svg class="w-5 h-5 text-terracotta-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                            Ver Rota no Google Maps
-                        </a>
+                    <div class="bg-terracota/10 rounded-2xl h-36 overflow-hidden flex items-center justify-center border border-terracota/20 relative">
+                        <div class="text-center p-4">
+                            <span class="block font-serif text-xl font-bold text-cafe">Café de Especialidade</span>
+                            <span class="text-xs text-terracota uppercase tracking-wider font-semibold">Torra Fresca</span>
+                        </div>
                     </div>
                 </div>
-
-                <!-- Painel Informativo Lateral -->
-                <div class="lg:col-span-5">
-                    <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-cream-200 space-y-6">
-                        <h3 class="font-serif text-xl font-bold text-cafe-900 border-b border-cream-200 pb-4">
-                            Informações Úteis
-                        </h3>
-                        
-                        <div class="space-y-4 text-sm">
-                            <div class="flex items-start gap-3">
-                                <span class="text-terracotta-600 font-bold text-lg leading-none">📍</span>
-                                <div>
-                                    <span class="font-semibold text-cafe-900 block">Endereço</span>
-                                    <span class="text-cafe-800">R. de São Bento 142, 1200-821 Lisboa, Portugal</span>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-3">
-                                <span class="text-terracotta-600 font-bold text-lg leading-none">📞</span>
-                                <div>
-                                    <span class="font-semibold text-cafe-900 block">Telefone</span>
-                                    <a href="tel:+351213456789" class="text-terracotta-700 hover:underline">+351 21 345 6789</a>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-3">
-                                <span class="text-terracotta-600 font-bold text-lg leading-none">🕒</span>
-                                <div>
-                                    <span class="font-semibold text-cafe-900 block">Horário de Funcionamento</span>
-                                    <span class="text-emerald-700 font-medium inline-block mt-0.5">● Aberto · Fecha às 19:00</span>
-                                    <div class="text-cafe-700 text-xs mt-1 space-y-0.5">
-                                        <p>Segunda a Sábado: 08:00 - 19:00</p>
-                                        <p>Domingo: 08:30 - 15:00</p>
-                                    </div>
-                                </div>
-                            </div>
+                <div class="space-y-3 pt-6">
+                    <div class="bg-amber-900/10 rounded-2xl h-36 overflow-hidden flex items-center justify-center border border-amber-900/20 relative">
+                        <div class="text-center p-4">
+                            <span class="block font-serif text-xl font-bold text-cafe">Brunch Diário</span>
+                            <span class="text-xs text-amber-800 uppercase tracking-wider font-semibold">Completo & Saboroso</span>
                         </div>
-
-                        <div class="pt-2">
-                            <a href="https://wa.me/351213456789?text=Olá!%20Gostaria%20de%20tirar%20dúvidas%20sobre%20o%20espaço." target="_blank" rel="noopener noreferrer" class="w-full py-3 bg-cream-100 hover:bg-cream-200 text-cafe-900 font-semibold rounded-xl text-center block transition-all text-sm border border-cream-300">
-                                Contactar via WhatsApp
-                            </a>
+                    </div>
+                    <div class="bg-cafe rounded-2xl h-44 overflow-hidden flex items-center justify-center relative shadow-lg">
+                        <div class="text-center p-4 text-creme">
+                            <span class="block font-serif text-2xl font-bold text-terracota">Torra & Pão</span>
+                            <span class="text-xs opacity-75 uppercase tracking-wider font-semibold">São Bento, Lisboa</span>
                         </div>
                     </div>
                 </div>
@@ -180,227 +119,256 @@
         </div>
     </section>
 
-    <!-- Secção Ementa em Destaque -->
-    <section id="ementa" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <span class="text-terracotta-600 font-semibold tracking-wider text-xs uppercase block mb-2">Ementa em Destaque</span>
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cafe-900">Sabores Artesanais Diários</h2>
-            <p class="text-cafe-800 mt-3 text-base">Todos os itens e preços exatos disponíveis na nossa cafetaria em Lisboa.</p>
+    <!-- Menu / Ementa em Destaque -->
+    <section id="ementa" class="py-20 max-w-4xl mx-auto px-4">
+        <div class="text-center space-y-3 mb-12">
+            <span class="text-terracota font-semibold tracking-wider text-xs uppercase">Ementa em Destaque</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-cafe">Sabores Autênticos Preparados Diariamente</h2>
+            <p class="text-cafe-light max-w-xl mx-auto text-sm md:text-base">Todos os preços exatos e especialidades da nossa casa, exatamente como apresentados no nosso balcão.</p>
         </div>
 
-        <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-cream-200">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6">
+        <div class="bg-white rounded-3xl p-6 md:p-10 shadow-sm border border-areia space-y-6">
+            <div class="space-y-4">
                 
-                <!-- Item da Ementa -->
-                <div class="flex items-baseline justify-between border-b border-cream-200 pb-4">
+                <!-- Item 1 -->
+                <div class="flex items-baseline justify-between border-b border-areia/60 pb-4 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-lg text-cafe-900">Espresso de Especialidade</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Grãos selecionados com torra artesanal.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Espresso de Especialidade</h3>
+                        <p class="text-xs text-cafe-light">Café selecionado de origem</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-lg ml-4">1,10 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">1,10 €</span>
+                    </div>
                 </div>
 
-                <!-- Item da Ementa -->
-                <div class="flex items-baseline justify-between border-b border-cream-200 pb-4">
+                <!-- Item 2 -->
+                <div class="flex items-baseline justify-between border-b border-areia/60 pb-4 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-lg text-cafe-900">Cappuccino</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Espresso duplo com emulsão de leite cremosa.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Cappuccino</h3>
+                        <p class="text-xs text-cafe-light">Espresso com leite vaporizado e textura cremosa</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-lg ml-4">2,40 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">2,40 €</span>
+                    </div>
                 </div>
 
-                <!-- Item da Ementa -->
-                <div class="flex items-baseline justify-between border-b border-cream-200 pb-4">
+                <!-- Item 3 -->
+                <div class="flex items-baseline justify-between border-b border-areia/60 pb-4 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-lg text-cafe-900">Flat White</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Equilíbrio perfeito entre espresso e microespuma.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Flat White</h3>
+                        <p class="text-xs text-cafe-light">Duplo shot de espresso com micro-espuma</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-lg ml-4">2,80 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">2,80 €</span>
+                    </div>
                 </div>
 
-                <!-- Item da Ementa -->
-                <div class="flex items-baseline justify-between border-b border-cream-200 pb-4">
+                <!-- Item 4 -->
+                <div class="flex items-baseline justify-between border-b border-areia/60 pb-4 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-lg text-cafe-900">Croissant Massa Mãe</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Folhado artesanal de fermentação natural.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Croissant Massa Mãe</h3>
+                        <p class="text-xs text-cafe-light">Folhado artesanal de fermentação natural</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-lg ml-4">1,80 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">1,80 €</span>
+                    </div>
                 </div>
 
-                <!-- Item da Ementa -->
-                <div class="flex items-baseline justify-between border-b border-cream-200 pb-4">
+                <!-- Item 5 -->
+                <div class="flex items-baseline justify-between border-b border-areia/60 pb-4 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-lg text-cafe-900">Pão de Trigo Artesanal (Massa Mãe)</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Broa de fermentação lenta, miolo fofo e crosta estaladiça.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Pão de Trigo Artesanal (Massa Mãe)</h3>
+                        <p class="text-xs text-cafe-light">Broa ou pão rústico de cozedura lenta</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-lg ml-4">3,20 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">3,20 €</span>
+                    </div>
                 </div>
 
-                <!-- Item da Ementa -->
-                <div class="flex items-baseline justify-between border-b border-cream-200 pb-4">
+                <!-- Item 6 -->
+                <div class="flex items-baseline justify-between border-b border-areia/60 pb-4 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-lg text-cafe-900">Torrada em Pão Artesanal com Manteiga e Flor de Sal</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Clássico da casa com manteiga artesanal e toque de flor de sal.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Torrada em Pão Artesanal com Manteiga e Flor de Sal</h3>
+                        <p class="text-xs text-cafe-light">Simplicidade perfeita com ingredientes premium</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-lg ml-4">2,50 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">2,50 €</span>
+                    </div>
                 </div>
 
-                <!-- Item da Ementa (Destaque span full) -->
-                <div class="md:col-span-2 flex items-baseline justify-between pt-2">
+                <!-- Item 7 -->
+                <div class="flex items-baseline justify-between pt-2 gap-4">
                     <div>
-                        <h4 class="font-serif font-bold text-xl text-cafe-900">Menu Brunch Completo</h4>
-                        <p class="text-xs text-cafe-800 mt-0.5">Inclui bebida quente, sumo natural do dia, torrada artesanal com massa mãe, croissant e acompanhamento especial.</p>
+                        <h3 class="font-serif font-bold text-lg text-cafe">Menu Brunch Completo</h3>
+                        <p class="text-xs text-cafe-light">Inclui bebida quente, sumo natural, pão/croissant, ovos e acompanhamentos</p>
                     </div>
-                    <span class="font-serif font-bold text-terracotta-700 text-xl ml-4">14,50 €</span>
+                    <div class="text-right shrink-0">
+                        <span class="font-bold text-terracota text-base md:text-lg">14,50 €</span>
+                    </div>
                 </div>
 
             </div>
 
-            <div class="mt-12 text-center border-t border-cream-200 pt-8">
-                <p class="text-cafe-800 text-sm mb-4">Deseja reservar uma mesa ou encomendar pão fresco para levar?</p>
-                <a href="https://wa.me/351213456789?text=Olá!%20Gostaria%20de%20encomendar%20produtos%20da%20ementa." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 bg-terracotta-600 text-white font-semibold rounded-full hover:bg-terracotta-700 shadow-md transition-all text-sm">
-                    Fazer Encomenda por WhatsApp
+            <div class="pt-6 border-t border-areia flex flex-col sm:flex-row items-center justify-between gap-4 bg-areia/30 p-4 rounded-2xl">
+                <div class="text-sm text-cafe-light text-center sm:text-left">
+                    Quer encomendar pão fresco ou reservar uma mesa? Fale connosco diretamente.
+                </div>
+                <a href="https://wa.me/351213456789?text=Olá,%20gostaria%20de%20encomendar%20produtos%20da%20Torra%20&%20Pão." target="_blank" rel="noopener noreferrer" 
+                   class="bg-terracota hover:bg-terracota-dark text-white text-sm font-medium px-5 py-2.5 rounded-xl transition-all shadow-sm shrink-0">
+                    Encomendar via WhatsApp
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Secção Sobre o Espaço -->
-    <section id="sobre" class="py-16 bg-cream-200/50 border-y border-cream-200">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                    <span class="text-terracotta-600 font-semibold tracking-wider text-xs uppercase block">O Nosso Espaço</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cafe-900">Aconchego e Tradição na Rua de São Bento</h2>
-                    <p class="text-cafe-800 leading-relaxed text-base">
-                        No Torra & Pão, acreditamos que o tempo dedicado à boa comida é tempo bem empregue. O nosso espaço em Lisboa foi desenhado para proporcionar um ambiente calmo, com aromas envolventes de café recém-moído e pão artesanal acabado de sair do forno.
-                    </p>
-                    <p class="text-cafe-800 leading-relaxed text-base">
-                        Trabalhamos exclusivamente com fermentação natural e ingredientes de origem local, garantindo qualidade superior em cada fatia e em cada chávena.
-                    </p>
-                </div>
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-cream-200 space-y-4">
-                    <h3 class="font-serif font-bold text-xl text-cafe-900">Porque Escolher-nos?</h3>
-                    <ul class="space-y-3 text-sm text-cafe-800">
-                        <li class="flex items-start gap-2">
-                            <span class="text-terracotta-600 font-bold">✓</span>
-                            <span>Pão de fermentação natural diário.</span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="text-terracotta-600 font-bold">✓</span>
-                            <span>Café de especialidade com grãos selecionados.</span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="text-terracotta-600 font-bold">✓</span>
-                            <span>Ambiente acolhedor no coração de Lisboa.</span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="text-terracotta-600 font-bold">✓</span>
-                            <span>Atendimento personalizado e familiar.</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Secção Avaliações Reais do Google -->
-    <section id="avaliacoes" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <span class="text-terracotta-600 font-semibold tracking-wider text-xs uppercase block mb-2">Testemunhos</span>
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cafe-900">Avaliações do Google</h2>
-            <p class="text-cafe-800 mt-3 text-base">O que dizem os nossos clientes sobre a experiência no Torra & Pão.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
-            <!-- Avaliação 1 -->
-            <div class="bg-white p-8 rounded-3xl shadow-sm border border-cream-200 flex flex-col justify-between">
-                <div>
-                    <div class="flex text-amber-500 mb-4">
-                        ★★★★★
-                    </div>
-                    <p class="text-cafe-900 font-serif italic text-lg leading-relaxed mb-6">
-                        "Melhor pão de fermentação natural de Lisboa! O café de especialidade é incrível e o ambiente acolhedor."
-                    </p>
-                </div>
-                <div class="flex items-center gap-3 border-t border-cream-200 pt-4">
-                    <div class="w-10 h-10 rounded-full bg-terracotta-100 text-terracotta-700 font-bold flex items-center justify-center font-serif">
-                        M
-                    </div>
-                    <div>
-                        <h4 class="font-bold text-cafe-900 text-sm">Maria Santos</h4>
-                        <span class="text-xs text-cafe-700">Cliente Verificado no Google</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Avaliação 2 -->
-            <div class="bg-white p-8 rounded-3xl shadow-sm border border-cream-200 flex flex-col justify-between">
-                <div>
-                    <div class="flex text-amber-500 mb-4">
-                        ★★★★★
-                    </div>
-                    <p class="text-cafe-900 font-serif italic text-lg leading-relaxed mb-6">
-                        "Brunch maravilhoso e atendimento impecável. Volto sempre."
-                    </p>
-                </div>
-                <div class="flex items-center gap-3 border-t border-cream-200 pt-4">
-                    <div class="w-10 h-10 rounded-full bg-terracotta-100 text-terracotta-700 font-bold flex items-center justify-center font-serif">
-                        J
-                    </div>
-                    <div>
-                        <h4 class="font-bold text-cafe-900 text-sm">João Pereira</h4>
-                        <span class="text-xs text-cafe-700">Cliente Verificado no Google</span>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Secção Contacto / Localização -->
-    <section id="contacto" class="py-16 bg-cream-100 border-t border-cream-200">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-            <span class="text-terracotta-600 font-semibold tracking-wider text-xs uppercase block">Visite-nos</span>
-            <h2 class="font-serif text-3xl font-bold text-cafe-900">Estamos à sua espera em Lisboa</h2>
-            <p class="text-cafe-800 text-base max-w-xl mx-auto">
-                Venha provar o nosso café de especialidade e o pão fresco do dia. Estamos situados na Rua de São Bento.
+    <!-- Sobre / A Nossa Casa -->
+    <section id="sobre" class="py-20 bg-areia/40 border-y border-areia">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-6">
+            <span class="text-terracota font-semibold tracking-wider text-xs uppercase">A Nossa Filosofia</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-cafe">O Sabor Genuíno da Tradição Atualizada</h2>
+            <p class="text-cafe-light text-base md:text-lg leading-relaxed font-normal max-w-2xl mx-auto">
+                Localizados na emblemática Rua de São Bento em Lisboa, dedicamo-nos à arte da panificação artesanal com massa mãe e ao café de especialidade rigorosamente extraído. Um espaço onde cada detalhe foi pensado para acolher o seu dia a dia.
             </p>
-            <div class="flex flex-wrap justify-center gap-4 pt-4">
-                <a href="https://www.google.com/maps/search/?api=1&query=Torra+&+Pão+Rua+de+São+Bento+142+Lisboa" target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-cafe-900 text-white font-semibold rounded-full hover:bg-cafe-800 shadow-md transition-all text-sm flex items-center gap-2">
-                    <svg class="w-4 h-4 text-terracotta-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                    Abrir no Google Maps
+        </div>
+    </section>
+
+    <!-- Horário de Funcionamento -->
+    <section id="horario" class="py-20 max-w-4xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-10 items-center bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-areia">
+            <div class="space-y-4">
+                <span class="text-terracota font-semibold tracking-wider text-xs uppercase">Visite-nos</span>
+                <h2 class="font-serif text-3xl font-bold text-cafe">Horário de Funcionamento</h2>
+                <p class="text-cafe-light text-sm">
+                    Estamos abertos todos os dias para lhe servir pão fresco, pequenos-almoços reconfortantes e brunches memoráveis.
+                </p>
+                <div class="pt-2">
+                    <span class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full text-xs font-medium border border-emerald-200">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        Aberto hoje até às 19:00
+                    </span>
+                </div>
+            </div>
+
+            <div class="space-y-3 text-sm border-t md:border-t-0 md:border-l border-areia pt-6 md:pt-0 md:pl-8">
+                <div class="flex justify-between py-2 border-b border-areia/60">
+                    <span class="font-medium text-cafe">Segunda a Sábado</span>
+                    <span class="text-cafe-light font-semibold">08:00 – 19:00</span>
+                </div>
+                <div class="flex justify-between py-2 border-b border-areia/60">
+                    <span class="font-medium text-cafe">Domingo</span>
+                    <span class="text-cafe-light font-semibold">08:30 – 15:00</span>
+                </div>
+                <div class="pt-2 text-xs text-cafe-light">
+                    * Encerramento às 19:00 nos dias úteis e Sábado.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações de Clientes -->
+    <section id="avaliacoes" class="py-20 bg-areia/30 border-y border-areia">
+        <div class="max-w-5xl mx-auto px-4 space-y-12">
+            <div class="text-center space-y-3">
+                <span class="text-terracota font-semibold tracking-wider text-xs uppercase">Opiniões Reais</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-cafe">O que dizem os nossos clientes</h2>
+                <div class="flex items-center justify-center gap-2 text-amber-500 pt-1">
+                    ★★★★★ <span class="text-sm font-bold text-cafe ml-1">4.8 / 5.0 (247 avaliações no Google)</span>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                
+                <!-- Avaliação 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-areia flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="text-amber-500 text-sm">★★★★★</div>
+                        <p class="text-cafe text-sm leading-relaxed italic">
+                            "Melhor pão de fermentação natural de Lisboa! O café de especialidade é incrível e o ambiente acolhedor."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-2 border-t border-areia/60">
+                        <div class="w-9 h-9 rounded-full bg-terracota/20 text-terracota font-bold flex items-center justify-center text-sm">
+                            M
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-sm text-cafe">Maria Santos</span>
+                            <span class="text-xs text-cafe-light">Cliente do Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avaliação 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-areia flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="text-amber-500 text-sm">★★★★★</div>
+                        <p class="text-cafe text-sm leading-relaxed italic">
+                            "Brunch maravilhoso e atendimento impecável. Volto sempre."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-2 border-t border-areia/60">
+                        <div class="w-9 h-9 rounded-full bg-cafe/20 text-cafe font-bold flex items-center justify-center text-sm">
+                            J
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-sm text-cafe">João Pereira</span>
+                            <span class="text-xs text-cafe-light">Cliente do Google</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto / Localização -->
+    <section id="contacto" class="py-20 max-w-4xl mx-auto px-4">
+        <div class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-areia text-center space-y-8">
+            <div class="space-y-3">
+                <span class="text-terracota font-semibold tracking-wider text-xs uppercase">Localização & Contacto</span>
+                <h2 class="font-serif text-3xl font-bold text-cafe">Venha Visitar-nos em Lisboa</h2>
+                <p class="text-cafe-light text-base">
+                    R. de São Bento 142, 1200-821 Lisboa, Portugal
+                </p>
+                <p class="text-cafe font-medium text-sm">
+                    Telefone: <a href="tel:+351213456789" class="text-terracota hover:underline">+351 21 345 6789</a>
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4 pt-2">
+                <a href="https://wa.me/351213456789?text=Olá,%20gostaria%20de%20obter%20informações%20ou%20fazer%20uma%20reserva." target="_blank" rel="noopener noreferrer" 
+                   class="bg-terracota hover:bg-terracota-dark text-white font-medium px-6 py-3.5 rounded-xl transition-all shadow-sm flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.767 5.766 0 1.015.27 1.968.742 2.788l-.789 2.877 2.955-.776c.78.434 1.688.685 2.659.685 3.181 0 5.767-2.587 5.767-5.766 0-3.18-2.586-5.765-5.767-5.765zm3.393 8.163c-.145.408-.838.747-1.157.794-.319.047-.723.076-1.164-.061-.397-.123-.912-.321-1.571-.603-1.077-.463-1.782-1.562-1.836-1.635-.054-.073-.435-.58-.435-1.107 0-.527.275-.785.372-.892.097-.107.212-.133.283-.133.071 0 .142.001.203.007.195.016.455-.075.711.558.256.633.871 2.133.947 2.287.076.154.127.334.025.538-.102.203-.153.33-.306.51-.153.18-.321.401-.459.538-.153.153-.313.32-.134.624.179.304.795 1.312 1.706 2.127 1.17 1.04 2.155 1.362 2.463 1.516.308.154.487.129.666-.077.179-.205.768-.895.973-1.201.205-.306.41-.255.688-.153.278.102 1.763.83 2.065.982.302.153.504.23.578.357.074.127.074.74-.131 1.347z"/></svg>
+                    Contactar via WhatsApp
                 </a>
-                <a href="https://wa.me/351213456789?text=Olá!%20Gostaria%20de%20entrar%20em%20contacto." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-terracotta-600 text-white font-semibold rounded-full hover:bg-terracotta-700 shadow-md transition-all text-sm flex items-center gap-2">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-                    Falar via WhatsApp
+                <a href="https://www.google.com/maps/search/?api=1&query=R.+de+São+Bento+142+Lisboa" target="_blank" rel="noopener noreferrer" 
+                   class="border border-cafe/20 hover:border-cafe text-cafe font-medium px-6 py-3.5 rounded-xl transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    Abrir no Google Maps
                 </a>
             </div>
         </div>
     </section>
 
     <!-- Rodapé -->
-    <footer class="bg-cafe-900 text-cream-200 py-10">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-            <div class="flex items-center space-x-2">
-                <span class="font-serif font-bold text-base text-white">Torra & Pão</span>
-                <span class="text-cafe-800">|</span>
-                <span>Cafetaria Artesanal em Lisboa</span>
-            </div>
-            <p class="text-cafe-300">© 2026 Torra & Pão. Todos os direitos reservados.</p>
+    <footer class="bg-cafe text-creme/70 py-10 text-center text-xs border-t border-cafe">
+        <div class="max-w-6xl mx-auto px-4 space-y-3">
+            <p class="font-serif text-creme text-lg font-bold">Torra & Pão</p>
+            <p>R. de São Bento 142, 1200-821 Lisboa, Portugal</p>
+            <p class="pt-4 border-t border-creme/10">© 2026 Torra & Pão. Todos os direitos reservados. Desenvolvido com excelência pelo peks studio.</p>
         </div>
     </footer>
 
-    <!-- Barra Fixa Mobile (Apenas em telemóveis - md:hidden) -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-cream-200 px-4 py-3 shadow-lg flex items-center justify-between gap-3">
-        <a href="https://www.google.com/maps/search/?api=1&query=Torra+&+Pão+Lisboa" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl border border-cafe-300 text-cafe-900 font-semibold text-xs text-center flex items-center justify-center gap-1.5 bg-cream-50">
-            <svg class="w-4 h-4 text-terracotta-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            Como Chegar
+    <!-- Barra Fixa Mobile (Apenas Mobile) -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-creme/95 backdrop-blur-md border-t border-areia p-3 flex gap-3 shadow-lg">
+        <a href="https://wa.me/351213456789?text=Olá,%20gostaria%20de%20encomendar%20na%20Torra%20&%20Pão." target="_blank" rel="noopener noreferrer" 
+           class="flex-1 bg-terracota hover:bg-terracota-dark text-white text-xs font-semibold py-3 px-4 rounded-xl text-center flex items-center justify-center gap-2 shadow-sm">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.767 5.766 0 1.015.27 1.968.742 2.788l-.789 2.877 2.955-.776c.78.434 1.688.685 2.659.685 3.181 0 5.767-2.587 5.767-5.766 0-3.18-2.586-5.765-5.767-5.765zm3.393 8.163c-.145.408-.838.747-1.157.794-.319.047-.723.076-1.164-.061-.397-.123-.912-.321-1.571-.603-1.077-.463-1.782-1.562-1.836-1.635-.054-.073-.435-.58-.435-1.107 0-.527.275-.785.372-.892.097-.107.212-.133.283-.133.071 0 .142.001.203.007.195.016.455-.075.711.558.256.633.871 2.133.947 2.287.076.154.127.334.025.538-.102.203-.153.33-.306.51-.153.18-.321.401-.459.538-.153.153-.313.32-.134.624.179.304.795 1.312 1.706 2.127 1.17 1.04 2.155 1.362 2.463 1.516.308.154.487.129.666-.077.179-.205.768-.895.973-1.201.205-.306.41-.255.688-.153.278.102 1.763.83 2.065.982.302.153.504.23.578.357.074.127.074.74-.131 1.347z"/></svg>
+            Encomendar
         </a>
-        <a href="https://wa.me/351213456789?text=Olá!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-terracotta-600 text-white font-semibold text-xs text-center flex items-center justify-center gap-1.5 shadow-sm">
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-            WhatsApp
+        <a href="https://www.google.com/maps/search/?api=1&query=R.+de+São+Bento+142+Lisboa" target="_blank" rel="noopener noreferrer" 
+           class="flex-1 border border-cafe/20 hover:border-cafe text-cafe text-xs font-semibold py-3 px-4 rounded-xl text-center flex items-center justify-center gap-2 bg-white">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Como Chegar
         </a>
     </div>
 
