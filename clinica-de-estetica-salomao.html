@@ -13,14 +13,18 @@
                     colors: {
                         salomao: {
                             50: '#fdf8f9',
-                            100: '#f9edf0',
-                            200: '#f4dde2',
-                            600: '#b85c75',
-                            700: '#9d445c',
-                            800: '#7e3347',
-                            900: '#5a2332',
+                            100: '#f7edef',
+                            200: '#eecdcd',
+                            600: '#a36374',
+                            700: '#8a4e5f',
+                            800: '#6b3c4b',
+                            900: '#4d2934',
                         },
-                        stonecustom: '#fcfbfb'
+                        blush: {
+                            light: '#fffcfd',
+                            DEFAULT: '#f9f0f2',
+                            dark: '#f0e1e4'
+                        }
                     },
                     fontFamily: {
                         sans: ['"Plus Jakarta Sans"', 'sans-serif'],
@@ -33,56 +37,57 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="bg-stonecustom text-slate-700 font-sans antialiased selection:bg-salomao-100 selection:text-salomao-800 pb-24 md:pb-0">
+<body class="bg-blush-light text-slate-700 font-sans antialiased selection:bg-salomao-100 selection:text-salomao-900 pb-24 md:pb-0">
 
     <!-- Top Bar / Aviso -->
-    <div class="bg-salomao-900 text-salomao-100 text-xs py-2.5 px-4 text-center font-medium tracking-wide">
-        <span class="inline-flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-300"></i> Av. Paulista, 2006 - 3º Andar Cj. 306 - Cerqueira César, São Paulo - SP</span>
+    <div class="bg-salomao-100 text-salomao-900 text-xs py-3 px-4 text-center font-medium tracking-wide flex items-center justify-center gap-2 border-b border-salomao-200">
+        <i class="fa-solid fa-location-dot text-salomao-700"></i>
+        <span>Av. Paulista, 2006 - 3º Andar Cj. 306 - Cerqueira César, São Paulo - SP</span>
     </div>
 
     <!-- Header / Navegação -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-rose-100/60 shadow-sm transition-all">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-rose-100 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
             <!-- Logo -->
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 rounded-xl bg-salomao-800 flex items-center justify-center text-white font-serif text-xl font-bold shadow-md group-hover:bg-salomao-700 transition-colors">
+            <a href="#" class="flex items-center gap-3.5 group">
+                <div class="w-11 h-11 rounded-full bg-salomao-800 flex items-center justify-center text-white font-serif text-xl font-bold shadow-md shadow-salomao-800/10 group-hover:bg-salomao-700 transition-colors">
                     S
                 </div>
                 <div>
-                    <span class="block font-serif text-lg font-bold text-salomao-900 leading-tight">Clínica Salomão</span>
-                    <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Estética Avançada</span>
+                    <span class="block font-serif text-xl font-bold text-salomao-900 tracking-tight leading-none">Salomão</span>
+                    <span class="block text-[10px] uppercase tracking-widest text-salomao-700 font-semibold mt-1">Estética Avançada</span>
                 </div>
             </a>
 
             <!-- Navegação Desktop -->
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-                <a href="#sobre" class="hover:text-salomao-700 transition-colors">A Clínica</a>
-                <a href="#especialidades" class="hover:text-salomao-700 transition-colors">Especialidades & Fios</a>
-                <a href="#equipe" class="hover:text-salomao-700 transition-colors">Corpo Clínico</a>
-                <a href="#avaliacoes" class="hover:text-salomao-700 transition-colors">Avaliações (548)</a>
-                <a href="#contato" class="hover:text-salomao-700 transition-colors">Localização & Horários</a>
+            <nav class="hidden md:flex items-center gap-10 text-sm font-medium text-slate-600">
+                <a href="#sobre" class="hover:text-salomao-800 transition-colors">A Clínica</a>
+                <a href="#especialidades" class="hover:text-salomao-800 transition-colors">Especialidades</a>
+                <a href="#equipe" class="hover:text-salomao-800 transition-colors">Corpo Clínico</a>
+                <a href="#avaliacoes" class="hover:text-salomao-800 transition-colors">Avaliações (548)</a>
+                <a href="#contato" class="hover:text-salomao-800 transition-colors">Localização</a>
             </nav>
 
             <!-- Ações -->
-            <div class="hidden sm:flex items-center gap-3">
-                <a href="https://wa.me/5511999349773?text=Olá! Gostaria de agendar uma avaliação na Clínica de Estética Salomão na Av. Paulista." target="_blank" class="bg-salomao-800 hover:bg-salomao-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-salomao-800/15 transition-all flex items-center gap-2">
-                    <i class="fa-brands fa-whatsapp text-lg text-emerald-300"></i>
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="https://wa.me/5511999349773?text=Olá! Gostaria de agendar uma avaliação na Clínica de Estética Salomão na Av. Paulista." target="_blank" class="bg-salomao-800 hover:bg-salomao-700 text-white text-xs uppercase tracking-wider font-bold px-6 py-3.5 rounded-full shadow-lg shadow-salomao-800/15 transition-all flex items-center gap-2.5">
+                    <i class="fa-brands fa-whatsapp text-base text-emerald-300"></i>
                     <span>Agendar Consulta</span>
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section (Mais espaçada, elegante e fluida) -->
-    <section class="relative bg-gradient-to-b from-salomao-50 via-white to-white py-20 lg:py-32 overflow-hidden border-b border-rose-100/40">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-b from-blush via-white to-white py-20 lg:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
                 <div class="lg:col-span-7 space-y-8">
                     <!-- Badge Google Rating -->
-                    <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-rose-100 shadow-sm text-xs font-semibold text-slate-700">
+                    <div class="inline-flex items-center gap-2.5 bg-white px-4 py-2 rounded-full border border-rose-100 shadow-sm text-xs font-medium text-slate-700">
                         <div class="flex text-amber-400 gap-0.5 text-xs">
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
@@ -90,40 +95,40 @@
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
                         </div>
-                        <span><strong>4,9</strong> no Google (548 avaliações)</span>
+                        <span><strong>4,9</strong> no Google &bull; 548 avaliações reais</span>
                     </div>
 
-                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-salomao-900 font-bold tracking-tight leading-[1.2]">
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-salomao-900 font-bold tracking-tight leading-[1.15]">
                         Rejuvenesça. <br><span class="text-salomao-700 italic font-normal">Sem promessas, só resultados.</span>
                     </h1>
 
-                    <p class="text-lg sm:text-xl text-slate-600 max-w-xl font-normal leading-relaxed">
-                        Líder em Fios na Av. Paulista. Na Salomão não trabalhamos com protocolo único. Cada rosto é diferente, cada necessidade é única. Descubra a solução ideal para você com nossa equipe especializada.
+                    <p class="text-lg sm:text-xl text-slate-600 max-w-xl font-light leading-relaxed">
+                        Líder em Fios na Av. Paulista. Na Salomão não trabalhamos com protocolo único. Cada rosto é único e merece um plano exclusivo para realçar sua essência com total segurança.
                     </p>
 
                     <!-- Números de destaque -->
-                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-rose-100/80 max-w-lg">
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-rose-100 max-w-lg">
                         <div>
-                            <span class="block font-serif text-2xl sm:text-3xl font-bold text-salomao-900">+15K</span>
-                            <span class="text-xs text-slate-500 font-medium">Clientes Atendidos</span>
+                            <span class="block font-serif text-3xl font-bold text-salomao-900">+15K</span>
+                            <span class="text-xs text-slate-500 font-medium tracking-wide mt-1 block">Clientes Atendidos</span>
                         </div>
                         <div>
-                            <span class="block font-serif text-2xl sm:text-3xl font-bold text-salomao-900">Referência</span>
-                            <span class="text-xs text-slate-500 font-medium">Líder em Fios de PDO</span>
+                            <span class="block font-serif text-3xl font-bold text-salomao-900">Referência</span>
+                            <span class="text-xs text-slate-500 font-medium tracking-wide mt-1 block">Líder em Fios de PDO</span>
                         </div>
                         <div>
-                            <span class="block font-serif text-2xl sm:text-3xl font-bold text-salomao-900">Av. Paulista</span>
-                            <span class="text-xs text-slate-500 font-medium">Localização Privilegiada</span>
+                            <span class="block font-serif text-3xl font-bold text-salomao-900">Paulista</span>
+                            <span class="text-xs text-slate-500 font-medium tracking-wide mt-1 block">Endereço Nobre</span>
                         </div>
                     </div>
 
                     <!-- Botões de Ação -->
                     <div class="flex flex-col sm:flex-row gap-4 pt-4">
-                        <a href="https://wa.me/5511999349773?text=Olá! Vi o site e gostaria de conversar sobre a melhor solução para o meu caso." target="_blank" class="bg-salomao-800 hover:bg-salomao-700 text-white font-semibold px-8 py-4 rounded-2xl shadow-lg shadow-salomao-800/20 text-center transition-all flex items-center justify-center gap-3">
+                        <a href="https://wa.me/5511999349773?text=Olá! Vi o site e gostaria de conversar sobre a melhor solução para o meu caso." target="_blank" class="bg-salomao-800 hover:bg-salomao-700 text-white font-semibold px-8 py-4 rounded-2xl shadow-xl shadow-salomao-800/20 text-center transition-all flex items-center justify-center gap-3">
                             <i class="fa-brands fa-whatsapp text-2xl text-emerald-300"></i>
                             <span>Falar no WhatsApp (11) 99934-9773</span>
                         </a>
-                        <a href="https://www.google.com/maps/search/?api=1&query=Clínica+de+Estética+Salomão+Av.+Paulista+2006+Sao+Paulo" target="_blank" class="border-2 border-salomao-200 hover:border-salomao-800 text-salomao-900 font-semibold px-6 py-4 rounded-2xl text-center transition-all flex items-center justify-center gap-2 bg-white/50">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Clínica+de+Estética+Salomão+Av.+Paulista+2006+Sao+Paulo" target="_blank" class="border-2 border-salomao-200 hover:border-salomao-800 text-salomao-900 font-semibold px-6 py-4 rounded-2xl text-center transition-all flex items-center justify-center gap-2.5 bg-white">
                             <i class="fa-solid fa-map-location-dot text-salomao-700"></i>
                             <span>Como Chegar (Maps)</span>
                         </a>
@@ -133,29 +138,16 @@
                 <div class="lg:col-span-5">
                     <div class="relative mx-auto max-w-md lg:max-w-none">
                         <!-- Card Imagem / Recepção -->
-                        <div class="bg-white p-4 rounded-3xl shadow-2xl border border-rose-100">
-                            <div class="rounded-2xl overflow-hidden bg-salomao-900 aspect-[4/3] relative flex items-center justify-center text-white p-8 text-center">
-                                <div class="absolute inset-0 bg-gradient-to-t from-salomao-900/95 via-salomao-900/50 to-transparent z-10"></div>
-                                <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#9d445c_1px,transparent_1px)] [background-size:16px_16px]"></div>
-                                <!-- Conteúdo interno simulando ambiente sofisticado -->
+                        <div class="bg-white p-6 rounded-3xl shadow-xl border border-rose-100">
+                            <div class="rounded-2xl overflow-hidden bg-salomao-100 aspect-[4/3] relative flex items-center justify-center text-salomao-900 p-8 text-center border border-rose-200">
+                                <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#8a4e5f_1px,transparent_1px)] [background-size:16px_16px]"></div>
                                 <div class="relative z-20 space-y-4">
-                                    <div class="w-16 h-16 bg-white/10 backdrop-blur-md rounded-2xl mx-auto flex items-center justify-center border border-white/20 shadow-inner">
-                                        <i class="fa-solid fa-spa text-3xl text-rose-200"></i>
+                                    <div class="w-16 h-16 bg-white rounded-2xl mx-auto flex items-center justify-center border border-rose-200 shadow-sm">
+                                        <i class="fa-solid fa-spa text-3xl text-salomao-700"></i>
                                     </div>
-                                    <span class="block font-serif text-2xl font-semibold">Ambiente Acolhedor & Sofisticado</span>
-                                    <p class="text-sm text-slate-200 max-w-xs mx-auto leading-relaxed">Conforto e total discrição no coração de São Paulo para cuidar da sua autoestima.</p>
+                                    <span class="block font-serif text-2xl font-semibold tracking-wide text-salomao-900">Clínica Salomão</span>
+                                    <p class="text-sm text-slate-600 max-w-xs mx-auto font-light leading-relaxed">Conforto, discrição e excelência técnica no coração de São Paulo.</p>
                                 </div>
-                            </div>
-                        </div>
-
-                        <!-- Mini Card Flutuante -->
-                        <div class="absolute -bottom-6 -left-6 bg-white p-4 sm:p-5 rounded-2xl shadow-xl border border-rose-100 hidden sm:flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-salomao-100 text-salomao-800 flex items-center justify-center font-bold text-xl">
-                                <i class="fa-solid fa-shield-heart"></i>
-                            </div>
-                            <div>
-                                <span class="block font-bold text-sm text-slate-800">Atendimento Humanizado</span>
-                                <span class="text-xs text-slate-500">Planos sob medida para você</span>
                             </div>
                         </div>
                     </div>
@@ -165,80 +157,80 @@
     </section>
 
     <!-- Seção Sobre a Abordagem -->
-    <section id="sobre" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="sobre" class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div class="space-y-6">
-                    <span class="text-xs uppercase tracking-widest text-salomao-700 font-bold bg-salomao-50 px-3.5 py-1.5 rounded-full border border-salomao-100">Filosofia Salomão</span>
+                    <span class="text-[11px] uppercase tracking-widest text-salomao-700 font-bold bg-blush px-4 py-1.5 rounded-full border border-rose-100">Filosofia Salomão</span>
                     <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-salomao-900 font-bold leading-tight">
                         Cada rosto é diferente. Cada necessidade é única.
                     </h2>
-                    <p class="text-slate-600 text-lg leading-relaxed">
-                        A Salomão não trabalha com protocolo único. Por isso a gente avalia cuidadosamente cada caso, entende exatamente o que você quer e monta um plano que faz sentido — assim como fazemos utilizando os três tipos de Fios de PDO para alcançar o objetivo da nossa paciente.
+                    <p class="text-slate-600 text-lg font-light leading-relaxed">
+                        A Salomão não trabalha com protocolo único. Avaliamos cuidadosamente cada caso, entendemos exatamente o que você deseja e montamos um plano que faz sentido — como fazemos utilizando os três tipos de Fios de PDO para alcançar o objetivo da nossa paciente.
                     </p>
-                    <p class="text-slate-600 leading-relaxed">
-                        Pode ser que você precise de fios, pode ser que você precise de outras coisas, e a gente descobre junto. Quer conversar sobre qual é a melhor solução para o seu caso?
+                    <p class="text-slate-600 font-light leading-relaxed">
+                        Pode ser que você precise de fios, pode ser que você precise de outras abordagens, e descobrimos juntas. Quer conversar sobre a melhor solução para o seu caso?
                     </p>
-                    <div class="pt-2">
+                    <div class="pt-3">
                         <a href="https://wa.me/5511999349773?text=Olá! Gostaria de conversar com a equipe sobre a melhor solução para o meu caso." target="_blank" class="inline-flex items-center gap-2 text-salomao-800 font-semibold hover:text-salomao-700 transition-colors group text-base">
                             <span>Chama a gente no WhatsApp</span>
-                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1.5 transition-transform"></i>
                         </a>
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <div class="bg-salomao-50/50 p-8 rounded-3xl border border-salomao-100 space-y-4 shadow-sm">
-                        <div class="w-12 h-12 rounded-2xl bg-salomao-800 text-white flex items-center justify-center font-bold text-lg">
+                    <div class="bg-blush/60 p-8 rounded-3xl border border-rose-100 space-y-4 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-salomao-800 text-white flex items-center justify-center font-bold text-lg shadow-md">
                             <i class="fa-solid fa-bullseye"></i>
                         </div>
                         <h3 class="font-serif font-bold text-salomao-900 text-xl">Sem Protocolo Padrão</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">Planos estéticos personalizados exclusivamente de acordo com sua anatomia e seus desejos.</p>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">Planos estéticos personalizados exclusivamente de acordo com sua anatomia.</p>
                     </div>
 
-                    <div class="bg-salomao-50/50 p-8 rounded-3xl border border-salomao-100 space-y-4 shadow-sm">
-                        <div class="w-12 h-12 rounded-2xl bg-salomao-800 text-white flex items-center justify-center font-bold text-lg">
+                    <div class="bg-blush/60 p-8 rounded-3xl border border-rose-100 space-y-4 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-salomao-800 text-white flex items-center justify-center font-bold text-lg shadow-md">
                             <i class="fa-solid fa-award"></i>
                         </div>
                         <h3 class="font-serif font-bold text-salomao-900 text-xl">Líder em Fios de PDO</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">Expertise reconhecida em sustentação e estímulo de colágeno na Avenida Paulista.</p>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">Expertise reconhecida em sustentação e estímulo de colágeno na Av. Paulista.</p>
                     </div>
 
-                    <div class="bg-salomao-50/50 p-8 rounded-3xl border border-salomao-100 sm:col-span-2 space-y-4 shadow-sm">
-                        <div class="w-12 h-12 rounded-2xl bg-salomao-800 text-white flex items-center justify-center font-bold text-lg">
+                    <div class="bg-blush/60 p-8 rounded-3xl border border-rose-100 sm:col-span-2 space-y-4 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-salomao-800 text-white flex items-center justify-center font-bold text-lg shadow-md">
                             <i class="fa-solid fa-user-doctor"></i>
                         </div>
                         <h3 class="font-serif font-bold text-salomao-900 text-xl">Segurança e Qualificação Técnica</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">Procedimentos executados por profissionais altamente capacitados e habilitados por seus respectivos conselhos de classe (CRBM e CRO).</p>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">Procedimentos executados por profissionais altamente capacitados e habilitados por seus respectivos conselhos de classe (CRBM e CRO).</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Seção Especialidades / Destaques -->
-    <section id="especialidades" class="py-24 bg-rose-50/30 border-t border-rose-100/60">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
-                <span class="text-xs uppercase tracking-widest text-salomao-700 font-bold bg-salomao-100 px-3.5 py-1.5 rounded-full">Tratamentos Avançados</span>
+    <!-- Seção Especialidades -->
+    <section id="especialidades" class="py-28 bg-blush/30 border-t border-rose-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-20">
+                <span class="text-[11px] uppercase tracking-widest text-salomao-700 font-bold bg-white px-4 py-1.5 rounded-full border border-rose-100 shadow-sm">Tratamentos Avançados</span>
                 <h2 class="font-serif text-3xl sm:text-4xl text-salomao-900 font-bold">Especialidades & Soluções</h2>
-                <p class="text-slate-600 text-lg">Combinamos tecnologia, ciência e arte para realçar sua beleza natural com total segurança.</p>
+                <p class="text-slate-600 text-lg font-light">Combinamos tecnologia, ciência e arte para realçar sua beleza natural.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Card 1 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100/80 hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 hover:shadow-md transition-all flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
-                        <div class="w-16 h-16 rounded-2xl bg-salomao-50 text-salomao-800 flex items-center justify-center text-2xl font-bold border border-salomao-100">
+                        <div class="w-16 h-16 rounded-2xl bg-blush text-salomao-800 flex items-center justify-center text-2xl font-bold border border-rose-100">
                             <i class="fa-solid fa-wand-magic-sparkles"></i>
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-salomao-900">Fios de PDO (Líderes na Paulista)</h3>
-                        <p class="text-slate-600 leading-relaxed">
+                        <p class="text-slate-600 font-light leading-relaxed">
                             Utilizamos os três tipos de Fios de PDO para tração, sustentação e estímulo profundo de colágeno, combatendo a flacidez sem cirurgia.
                         </p>
                     </div>
                     <div>
-                        <a href="https://wa.me/5511999349773?text=Olá! Gostaria de saber mais sobre os Fios de PDO na Clínica Salomão." target="_blank" class="w-full bg-salomao-50 hover:bg-salomao-100 text-salomao-900 font-semibold py-3.5 rounded-xl text-sm transition-colors flex items-center justify-center gap-2 border border-salomao-100">
+                        <a href="https://wa.me/5511999349773?text=Olá! Gostaria de saber mais sobre os Fios de PDO na Clínica Salomão." target="_blank" class="w-full bg-blush/60 hover:bg-blush text-salomao-900 font-semibold py-3.5 rounded-xl text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2 border border-rose-100">
                             <span>Consultar sobre Fios</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
@@ -246,18 +238,18 @@
                 </div>
 
                 <!-- Card 2 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100/80 hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 hover:shadow-md transition-all flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
-                        <div class="w-16 h-16 rounded-2xl bg-salomao-50 text-salomao-800 flex items-center justify-center text-2xl font-bold border border-salomao-100">
+                        <div class="w-16 h-16 rounded-2xl bg-blush text-salomao-800 flex items-center justify-center text-2xl font-bold border border-rose-100">
                             <i class="fa-solid fa-face-smile"></i>
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-salomao-900">Harmonização Orofacial</h3>
-                        <p class="text-slate-600 leading-relaxed">
+                        <p class="text-slate-600 font-light leading-relaxed">
                             Procedimentos faciais integrados para reequilibrar proporções, volumização natural e rejuvenescimento global com harmonia.
                         </p>
                     </div>
                     <div>
-                        <a href="https://wa.me/5511999349773?text=Olá! Gostaria de saber mais sobre Harmonização Orofacial." target="_blank" class="w-full bg-salomao-50 hover:bg-salomao-100 text-salomao-900 font-semibold py-3.5 rounded-xl text-sm transition-colors flex items-center justify-center gap-2 border border-salomao-100">
+                        <a href="https://wa.me/5511999349773?text=Olá! Gostaria de saber mais sobre Harmonização Orofacial." target="_blank" class="w-full bg-blush/60 hover:bg-blush text-salomao-900 font-semibold py-3.5 rounded-xl text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2 border border-rose-100">
                             <span>Consultar Harmonização</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
@@ -265,18 +257,18 @@
                 </div>
 
                 <!-- Card 3 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100/80 hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 hover:shadow-md transition-all flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
-                        <div class="w-16 h-16 rounded-2xl bg-salomao-50 text-salomao-800 flex items-center justify-center text-2xl font-bold border border-salomao-100">
+                        <div class="w-16 h-16 rounded-2xl bg-blush text-salomao-800 flex items-center justify-center text-2xl font-bold border border-rose-100">
                             <i class="fa-solid fa-heart-pulse"></i>
                         </div>
-                        <h3 class="font-serif text-2xl font-bold text-salomao-900">Planos de Estética Personalizados</h3>
-                        <p class="text-slate-600 leading-relaxed">
+                        <h3 class="font-serif text-2xl font-bold text-salomao-900">Planos Personalizados</h3>
+                        <p class="text-slate-600 font-light leading-relaxed">
                             Avaliação minuciosa para combinar tratamentos corporais e faciais que atendam perfeitamente aos seus objetivos estéticos.
                         </p>
                     </div>
                     <div>
-                        <a href="https://wa.me/5511999349773?text=Olá! Gostaria de agendar uma avaliação personalizada." target="_blank" class="w-full bg-salomao-50 hover:bg-salomao-100 text-salomao-900 font-semibold py-3.5 rounded-xl text-sm transition-colors flex items-center justify-center gap-2 border border-salomao-100">
+                        <a href="https://wa.me/5511999349773?text=Olá! Gostaria de agendar uma avaliação personalizada." target="_blank" class="w-full bg-blush/60 hover:bg-blush text-salomao-900 font-semibold py-3.5 rounded-xl text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2 border border-rose-100">
                             <span>Agendar Avaliação</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
@@ -287,48 +279,48 @@
     </section>
 
     <!-- Seção Corpo Clínico -->
-    <section id="equipe" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
-                <span class="text-xs uppercase tracking-widest text-salomao-700 font-bold bg-salomao-50 px-3.5 py-1.5 rounded-full border border-salomao-100">Profissionais Habilitados</span>
+    <section id="equipe" class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-20">
+                <span class="text-[11px] uppercase tracking-widest text-salomao-700 font-bold bg-blush px-4 py-1.5 rounded-full border border-rose-100">Profissionais Habilitados</span>
                 <h2 class="font-serif text-3xl sm:text-4xl text-salomao-900 font-bold">Nosso Corpo Clínico</h2>
-                <p class="text-slate-600 text-lg">Especialistas comprometidas com a ética, segurança e excelência em resultados.</p>
+                <p class="text-slate-600 text-lg font-light">Especialistas comprometidas com a ética, segurança e excelência em resultados.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Profissional 1 -->
-                <div class="bg-salomao-50/40 rounded-3xl p-8 border border-salomao-100 text-center space-y-4 shadow-sm">
+                <div class="bg-blush/40 rounded-3xl p-8 border border-rose-100 text-center space-y-4 shadow-sm">
                     <div class="w-20 h-20 rounded-full bg-salomao-800 text-white flex items-center justify-center font-serif text-2xl font-bold mx-auto shadow-md">
                         VP
                     </div>
                     <div>
                         <h3 class="font-serif font-bold text-salomao-900 text-xl">Dra. Vanessa Pouza</h3>
-                        <span class="text-xs font-semibold text-salomao-700 uppercase tracking-wider block mt-1.5">Biomédica Esteta / RT</span>
-                        <span class="text-xs text-slate-500 block mt-1">CRBM: 22183</span>
+                        <span class="text-[11px] font-semibold text-salomao-700 uppercase tracking-widest block mt-1.5">Biomédica Esteta / RT</span>
+                        <span class="text-xs text-slate-500 block mt-1 font-light">CRBM: 22183</span>
                     </div>
                 </div>
 
                 <!-- Profissional 2 -->
-                <div class="bg-salomao-50/40 rounded-3xl p-8 border border-salomao-100 text-center space-y-4 shadow-sm">
+                <div class="bg-blush/40 rounded-3xl p-8 border border-rose-100 text-center space-y-4 shadow-sm">
                     <div class="w-20 h-20 rounded-full bg-salomao-800 text-white flex items-center justify-center font-serif text-2xl font-bold mx-auto shadow-md">
                         CA
                     </div>
                     <div>
                         <h3 class="font-serif font-bold text-salomao-900 text-xl">Dra. Carol Anghinoni</h3>
-                        <span class="text-xs font-semibold text-salomao-700 uppercase tracking-wider block mt-1.5">Biomédica Esteta</span>
-                        <span class="text-xs text-slate-500 block mt-1">CRBM: 34252</span>
+                        <span class="text-[11px] font-semibold text-salomao-700 uppercase tracking-widest block mt-1.5">Biomédica Esteta</span>
+                        <span class="text-xs text-slate-500 block mt-1 font-light">CRBM: 34252</span>
                     </div>
                 </div>
 
                 <!-- Profissional 3 -->
-                <div class="bg-salomao-50/40 rounded-3xl p-8 border border-salomao-100 text-center space-y-4 shadow-sm">
+                <div class="bg-blush/40 rounded-3xl p-8 border border-rose-100 text-center space-y-4 shadow-sm">
                     <div class="w-20 h-20 rounded-full bg-salomao-800 text-white flex items-center justify-center font-serif text-2xl font-bold mx-auto shadow-md">
                         AP
                     </div>
                     <div>
                         <h3 class="font-serif font-bold text-salomao-900 text-xl">Dra. Ana Paula Dantas</h3>
-                        <span class="text-xs font-semibold text-salomao-700 uppercase tracking-wider block mt-1.5">Cirurgiã Dentista - Harmonização Orofacial</span>
-                        <span class="text-xs text-slate-500 block mt-1">CRO MG: 27804</span>
+                        <span class="text-[11px] font-semibold text-salomao-700 uppercase tracking-widest block mt-1.5">Cirurgiã Dentista - Harmonização</span>
+                        <span class="text-xs text-slate-500 block mt-1 font-light">CRO MG: 27804</span>
                     </div>
                 </div>
             </div>
@@ -336,20 +328,20 @@
     </section>
 
     <!-- Seção de Avaliações Reais do Google -->
-    <section id="avaliacoes" class="py-24 bg-rose-50/30 border-t border-rose-100/60">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+    <section id="avaliacoes" class="py-28 bg-blush/30 border-t border-rose-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-20">
                 <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-rose-100 shadow-sm text-xs font-bold text-slate-700">
                     <span class="text-amber-500 text-sm">★★★★★</span>
                     <span>Nota 4,9 no Google com 548 avaliações</span>
                 </div>
                 <h2 class="font-serif text-3xl sm:text-4xl text-salomao-900 font-bold">O que dizem nossos pacientes</h2>
-                <p class="text-slate-600 text-lg">Histórias reais de quem confia na Clínica de Estética Salomão.</p>
+                <p class="text-slate-600 text-lg font-light">Histórias reais de quem confia na Clínica de Estética Salomão.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Avaliação 1 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100/80 flex flex-col justify-between space-y-6">
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
                         <div class="flex text-amber-400 gap-1 text-sm">
                             <i class="fa-solid fa-star"></i>
@@ -358,23 +350,23 @@
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
                         </div>
-                        <p class="text-slate-600 italic text-sm leading-relaxed">
-                            "Atendimento impecável desde a recepção até o procedimento. A Dra. Vanessa é extremamente cuidadosa e detalhista. Recomendo de olhos fechados!"
+                        <p class="text-slate-600 italic font-light text-sm leading-relaxed">
+                            &ldquo;Atendimento impecável desde a recepção até o procedimento. A Dra. Vanessa é extremamente cuidadosa e detalhista. Recomendo de olhos fechados!&rdquo;
                         </p>
                     </div>
-                    <div class="flex items-center gap-3 pt-4 border-t border-rose-100/60">
-                        <div class="w-10 h-10 rounded-full bg-salomao-100 text-salomao-800 font-bold flex items-center justify-center text-sm">
+                    <div class="flex items-center gap-3 pt-4 border-t border-rose-100">
+                        <div class="w-10 h-10 rounded-full bg-blush text-salomao-800 font-bold flex items-center justify-center text-sm">
                             MC
                         </div>
                         <div>
                             <span class="block font-semibold text-sm text-slate-800">Mariana Costa</span>
-                            <span class="text-xs text-slate-400">Paciente verificada no Google</span>
+                            <span class="text-xs text-slate-400 font-light">Paciente verificada no Google</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Avaliação 2 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100/80 flex flex-col justify-between space-y-6">
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
                         <div class="flex text-amber-400 gap-1 text-sm">
                             <i class="fa-solid fa-star"></i>
@@ -383,23 +375,23 @@
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
                         </div>
-                        <p class="text-slate-600 italic text-sm leading-relaxed">
-                            "Lugar maravilhoso na Av. Paulista. Fiz os Fios de PDO e o resultado superou todas as expectativas. Profissionais altamente qualificadas."
+                        <p class="text-slate-600 italic font-light text-sm leading-relaxed">
+                            &ldquo;Lugar maravilhoso na Av. Paulista. Fiz os Fios de PDO e o resultado superou todas as expectativas. Profissionais altamente qualificadas.&rdquo;
                         </p>
                     </div>
-                    <div class="flex items-center gap-3 pt-4 border-t border-rose-100/60">
-                        <div class="w-10 h-10 rounded-full bg-salomao-100 text-salomao-800 font-bold flex items-center justify-center text-sm">
+                    <div class="flex items-center gap-3 pt-4 border-t border-rose-100">
+                        <div class="w-10 h-10 rounded-full bg-blush text-salomao-800 font-bold flex items-center justify-center text-sm">
                             JS
                         </div>
                         <div>
                             <span class="block font-semibold text-sm text-slate-800">Juliana Souza</span>
-                            <span class="text-xs text-slate-400">Paciente verificada no Google</span>
+                            <span class="text-xs text-slate-400 font-light">Paciente verificada no Google</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Avaliação 3 -->
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100/80 flex flex-col justify-between space-y-6">
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-rose-100 flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
                         <div class="flex text-amber-400 gap-1 text-sm">
                             <i class="fa-solid fa-star"></i>
@@ -408,17 +400,17 @@
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
                         </div>
-                        <p class="text-slate-600 italic text-sm leading-relaxed">
-                            "Excelente atendimento e clareza nas explicações. Não empurram procedimentos desnecessários, avaliam o que realmente traz resultado para o rosto."
+                        <p class="text-slate-600 italic font-light text-sm leading-relaxed">
+                            &ldquo;Excelente atendimento e clareza nas explicações. Não empurram procedimentos desnecessários, avaliam o que realmente traz resultado para o rosto.&rdquo;
                         </p>
                     </div>
-                    <div class="flex items-center gap-3 pt-4 border-t border-rose-100/60">
-                        <div class="w-10 h-10 rounded-full bg-salomao-100 text-salomao-800 font-bold flex items-center justify-center text-sm">
+                    <div class="flex items-center gap-3 pt-4 border-t border-rose-100">
+                        <div class="w-10 h-10 rounded-full bg-blush text-salomao-800 font-bold flex items-center justify-center text-sm">
                             RC
                         </div>
                         <div>
                             <span class="block font-semibold text-sm text-slate-800">Renata Carvalho</span>
-                            <span class="text-xs text-slate-400">Paciente verificada no Google</span>
+                            <span class="text-xs text-slate-400 font-light">Paciente verificada no Google</span>
                         </div>
                     </div>
                 </div>
@@ -427,26 +419,26 @@
     </section>
 
     <!-- Seção Contato / Localização & Horários -->
-    <section id="contato" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contato" class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
                 <!-- Informações -->
                 <div class="lg:col-span-6 space-y-8">
                     <div>
-                        <span class="text-xs uppercase tracking-widest text-salomao-700 font-bold bg-salomao-50 px-3.5 py-1.5 rounded-full border border-salomao-100">Atendimento</span>
+                        <span class="text-[11px] uppercase tracking-widest text-salomao-700 font-bold bg-blush px-4 py-1.5 rounded-full border border-rose-100">Atendimento</span>
                         <h2 class="font-serif text-3xl sm:text-4xl text-salomao-900 font-bold mt-4">Venha nos visitar</h2>
-                        <p class="text-slate-600 mt-2 text-lg">Estamos localizados no coração financeiro de São Paulo com total comodidade e segurança.</p>
+                        <p class="text-slate-600 mt-2 text-lg font-light">Localização privilegiada na Av. Paulista com total comodidade e segurança.</p>
                     </div>
 
                     <div class="space-y-6">
                         <!-- Endereço -->
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-2xl bg-salomao-50 text-salomao-800 flex items-center justify-center shrink-0 text-lg border border-salomao-100">
+                            <div class="w-12 h-12 rounded-2xl bg-blush text-salomao-800 flex items-center justify-center shrink-0 text-lg border border-rose-100">
                                 <i class="fa-solid fa-location-dot"></i>
                             </div>
                             <div>
                                 <h3 class="font-serif font-bold text-salomao-900 text-lg">Endereço</h3>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">Av. Paulista, 2006 - 3º Andar Cj. 306<br>Cerqueira César, São Paulo - SP, 01310-200</p>
+                                <p class="text-sm text-slate-600 font-light mt-1 leading-relaxed">Av. Paulista, 2006 - 3º Andar Cj. 306<br>Cerqueira César, São Paulo - SP, 01310-200</p>
                                 <a href="https://www.google.com/maps/search/?api=1&query=Av.+Paulista+2006+Sao+Paulo" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-semibold text-salomao-700 hover:text-salomao-900 mt-2">
                                     <span>Abrir no Google Maps</span>
                                     <i class="fa-solid fa-external-link-alt"></i>
@@ -456,27 +448,27 @@
 
                         <!-- Horários -->
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-2xl bg-salomao-50 text-salomao-800 flex items-center justify-center shrink-0 text-lg border border-salomao-100">
+                            <div class="w-12 h-12 rounded-2xl bg-blush text-salomao-800 flex items-center justify-center shrink-0 text-lg border border-rose-100">
                                 <i class="fa-regular fa-clock"></i>
                             </div>
                             <div>
                                 <h3 class="font-serif font-bold text-salomao-900 text-lg">Horário de Funcionamento</h3>
-                                <div class="text-sm text-slate-600 mt-2 space-y-1.5">
-                                    <p class="flex justify-between gap-8"><span>Segunda à Sexta:</span> <strong class="text-slate-800">09h às 18h</strong></p>
-                                    <p class="flex justify-between gap-8"><span>Sábado:</span> <strong class="text-slate-800">09h às 13h</strong></p>
-                                    <p class="flex justify-between gap-8"><span>Domingo:</span> <strong class="text-slate-800">Fechado</strong></p>
+                                <div class="text-sm text-slate-600 font-light mt-2 space-y-1.5">
+                                    <p class="flex justify-between gap-8"><span>Segunda à Sexta:</span> <strong class="text-slate-800 font-medium">09h às 18h</strong></p>
+                                    <p class="flex justify-between gap-8"><span>Sábado:</span> <strong class="text-slate-800 font-medium">09h às 13h</strong></p>
+                                    <p class="flex justify-between gap-8"><span>Domingo:</span> <strong class="text-slate-800 font-medium">Fechado</strong></p>
                                 </div>
                             </div>
                         </div>
 
                         <!-- Contato / WhatsApp -->
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-2xl bg-salomao-50 text-salomao-800 flex items-center justify-center shrink-0 text-lg border border-salomao-100">
+                            <div class="w-12 h-12 rounded-2xl bg-blush text-salomao-800 flex items-center justify-center shrink-0 text-lg border border-rose-100">
                                 <i class="fa-brands fa-whatsapp"></i>
                             </div>
                             <div>
                                 <h3 class="font-serif font-bold text-salomao-900 text-lg">Contato Direto</h3>
-                                <p class="text-sm text-slate-600 mt-1">WhatsApp: (11) 99934-9773 / (11) 97562-4835</p>
+                                <p class="text-sm text-slate-600 font-light mt-1">WhatsApp: (11) 99934-9773 / (11) 97562-4835</p>
                                 <a href="https://wa.me/5511999349773?text=Olá! Gostaria de tirar dúvidas sobre os atendimentos da clínica." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-semibold text-salomao-700 hover:text-salomao-900 mt-2">
                                     <span>Enviar mensagem agora</span>
                                     <i class="fa-solid fa-arrow-right"></i>
@@ -487,31 +479,31 @@
                 </div>
 
                 <!-- Call to Action Card -->
-                <div class="lg:col-span-6 bg-salomao-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl space-y-8 relative overflow-hidden">
-                    <div class="absolute -right-10 -bottom-10 w-60 h-60 bg-salomao-800/50 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="lg:col-span-6 bg-salomao-800 text-white rounded-3xl p-8 sm:p-12 shadow-2xl space-y-8 relative overflow-hidden">
+                    <div class="absolute -right-10 -bottom-10 w-60 h-60 bg-salomao-700/50 rounded-full blur-3xl pointer-events-none"></div>
                     <div class="relative z-10 space-y-4">
-                        <span class="text-xs uppercase tracking-wider text-rose-200 font-bold">Agende sua Avaliação</span>
+                        <span class="text-[11px] uppercase tracking-wider text-rose-200 font-bold">Agende sua Avaliação</span>
                         <h3 class="font-serif text-3xl font-bold">Dê o primeiro passo para o seu rejuvenescimento</h3>
-                        <p class="text-salomao-100 text-base leading-relaxed">
-                            Agende agora pelo WhatsApp com nossa equipe. Sem compromisso, esclareça suas dúvidas e descubra o plano ideal para o seu rosto.
+                        <p class="text-blush-light text-base font-light leading-relaxed">
+                            Agende agora pelo WhatsApp com nossa equipe. Sem compromisso, tire suas dúvidas e descubra o plano ideal para o seu rosto.
                         </p>
                     </div>
 
                     <div class="relative z-10 pt-2 space-y-4">
                         <a href="https://wa.me/5511999349773?text=Olá! Quero agendar minha avaliação na Clínica de Estética Salomão." target="_blank" class="w-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold py-4.5 rounded-2xl text-center transition-all flex items-center justify-center gap-3 shadow-lg">
                             <i class="fa-brands fa-whatsapp text-2xl"></i>
-                            <span class="text-base">Agendar pelo WhatsApp (11) 99934-9773</span>
+                            <span class="text-sm uppercase tracking-wider">Agendar pelo WhatsApp (11) 99934-9773</span>
                         </a>
-                        <p class="text-center text-xs text-salomao-100/70">Atendimento rápido e personalizado de segunda a sábado.</p>
+                        <p class="text-center text-xs text-rose-200/90 font-light">Atendimento rápido e personalizado de segunda a sábado.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Disclaimer Médico/Legal Obrigatório conforme extraído dos prints -->
-    <section class="bg-salomao-50 py-10 border-t border-salomao-100 text-xs text-slate-500">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2 leading-relaxed">
+    <!-- Disclaimer Médico/Legal Obrigatório -->
+    <section class="bg-blush py-10 border-t border-rose-100 text-xs text-slate-500 font-light">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-2 leading-relaxed">
             <p>* Esta página e suas imagens não representam, em hipótese alguma, garantia de resultado. Cada ser humano tem características anatômicas e fisiológicas únicas.</p>
             <p>* A(s) prática(s) e procedimento(s) demonstrados somente podem ser executados por profissional capacitado e habilitado por seu respectivo conselho profissional. Vedado o uso das práticas aqui demonstradas por não habilitados.</p>
             <p>* Divulgação autorizada pelo usuário.</p>
@@ -520,21 +512,21 @@
 
     <!-- Rodapé -->
     <footer class="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
             <div class="flex items-center gap-3">
-                <div class="w-8 h-8 rounded-lg bg-salomao-800 flex items-center justify-center text-white font-serif font-bold text-sm">
+                <div class="w-8 h-8 rounded-full bg-salomao-800 flex items-center justify-center text-white font-serif font-bold text-sm">
                     S
                 </div>
                 <span class="font-serif font-bold text-white text-base">Clínica de Estética Salomão</span>
             </div>
-            <p class="text-xs text-slate-400">
+            <p class="text-xs text-slate-400 font-light">
                 © 2026 Clínica de Estética Salomão. Todos os direitos reservados. Av. Paulista, São Paulo - SP.
             </p>
         </div>
     </footer>
 
     <!-- Barra Fixa Mobile (Apenas telas menores que md) -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur border-t border-rose-100 px-4 py-3.5 shadow-2xl flex items-center gap-3">
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-rose-100 px-4 py-3.5 shadow-2xl flex items-center gap-3">
         <a href="https://www.google.com/maps/search/?api=1&query=Clínica+de+Estética+Salomão+Av.+Paulista+2006+Sao+Paulo" target="_blank" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-3 px-3 rounded-xl text-xs text-center flex items-center justify-center gap-2 transition-colors">
             <i class="fa-solid fa-map-location-dot text-salomao-700 text-sm"></i>
             <span>Como Chegar</span>
